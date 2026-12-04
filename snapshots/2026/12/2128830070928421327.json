@@ -1,0 +1,354 @@
+{
+  "raw": {
+    "result": {
+      "typename": "Tweet",
+      "cashtagAttachments": [],
+      "core": {
+        "userResults": {
+          "result": {
+            "typename": "User",
+            "actionCounts": {
+              "favoritesCount": 642
+            },
+            "affiliatesHighlightedLabel": {},
+            "avatar": {
+              "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+            },
+            "banner": {
+              "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+            },
+            "core": {
+              "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+              "name": "教養人",
+              "screenName": "299792457_"
+            },
+            "followRequestSent": false,
+            "hasGraduatedAccess": true,
+            "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+            "isBlueVerified": false,
+            "location": {
+              "location": ""
+            },
+            "mediaPermissions": {
+              "canMediaTag": false
+            },
+            "notificationsSettings": {
+              "notificationsEnabled": false
+            },
+            "parodyCommentaryFanLabel": "None",
+            "pinnedItems": {
+              "tweetIdsStr": [
+                "2083383324878471254"
+              ]
+            },
+            "possiblySensitive": false,
+            "privacy": {
+              "_protected": false
+            },
+            "profileBio": {
+              "description": "みんなのフレネミー",
+              "entities": {
+                "description": {}
+              }
+            },
+            "profileDescriptionLanguage": "ja",
+            "profileImageShape": "Circle",
+            "profileMetadata": {
+              "profileInterstitialType": ""
+            },
+            "profileTranslation": {
+              "translatorType": "none"
+            },
+            "relationshipCounts": {
+              "followers": 43,
+              "following": 43
+            },
+            "relationshipPerspectives": {
+              "blockedBy": false,
+              "blocking": false,
+              "followedBy": false,
+              "following": false,
+              "liveFollowing": false,
+              "muting": false
+            },
+            "restId": "1966785609529483264",
+            "superFollowEligible": false,
+            "superFollowedBy": false,
+            "superFollowing": false,
+            "tweetCounts": {
+              "mediaTweets": 30,
+              "tweets": 205
+            },
+            "verification": {
+              "verified": false
+            },
+            "website": {
+              "url": ""
+            }
+          }
+        }
+      },
+      "editControl": {
+        "editTweetIds": [
+          "2128830070928421327"
+        ],
+        "editableUntilMsecs": "1796391215000",
+        "editsRemaining": "5",
+        "isEditEligible": true
+      },
+      "grokAnalysisButton": true,
+      "grokAnnotations": {
+        "isImageEditableByGrok": false
+      },
+      "grokTranslatedPostWithAvailability": {
+        "isAvailable": false
+      },
+      "hasBirdwatchNotes": false,
+      "isTranslatable": true,
+      "legacy": {
+        "bookmarkCount": 0,
+        "bookmarked": false,
+        "conversationIdStr": "2128830070928421327",
+        "createdAt": "Fri Dec 04 12:33:35 +0000 2026",
+        "displayTextRange": [
+          0,
+          13
+        ],
+        "entities": {},
+        "favoriteCount": 3,
+        "favorited": false,
+        "fullText": "来世は名大工学部に行きたい",
+        "idStr": "2128830070928421327",
+        "isQuoteStatus": false,
+        "lang": "ja",
+        "quoteCount": 0,
+        "replyCount": 0,
+        "retweetCount": 0,
+        "retweeted": false,
+        "userIdStr": "1966785609529483264"
+      },
+      "restId": "2128830070928421327",
+      "unmentionData": {},
+      "views": {
+        "count": "154",
+        "state": "EnabledWithCount"
+      }
+    }
+  },
+  "tweet": {
+    "typename": "Tweet",
+    "cashtagAttachments": [],
+    "core": {
+      "userResults": {
+        "result": {
+          "typename": "User",
+          "actionCounts": {
+            "favoritesCount": 642
+          },
+          "affiliatesHighlightedLabel": {},
+          "avatar": {
+            "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+          },
+          "banner": {
+            "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+          },
+          "core": {
+            "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+            "name": "教養人",
+            "screenName": "299792457_"
+          },
+          "followRequestSent": false,
+          "hasGraduatedAccess": true,
+          "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+          "isBlueVerified": false,
+          "location": {
+            "location": ""
+          },
+          "mediaPermissions": {
+            "canMediaTag": false
+          },
+          "notificationsSettings": {
+            "notificationsEnabled": false
+          },
+          "parodyCommentaryFanLabel": "None",
+          "pinnedItems": {
+            "tweetIdsStr": [
+              "2083383324878471254"
+            ]
+          },
+          "possiblySensitive": false,
+          "privacy": {
+            "_protected": false
+          },
+          "profileBio": {
+            "description": "みんなのフレネミー",
+            "entities": {
+              "description": {}
+            }
+          },
+          "profileDescriptionLanguage": "ja",
+          "profileImageShape": "Circle",
+          "profileMetadata": {
+            "profileInterstitialType": ""
+          },
+          "profileTranslation": {
+            "translatorType": "none"
+          },
+          "relationshipCounts": {
+            "followers": 43,
+            "following": 43
+          },
+          "relationshipPerspectives": {
+            "blockedBy": false,
+            "blocking": false,
+            "followedBy": false,
+            "following": false,
+            "liveFollowing": false,
+            "muting": false
+          },
+          "restId": "1966785609529483264",
+          "superFollowEligible": false,
+          "superFollowedBy": false,
+          "superFollowing": false,
+          "tweetCounts": {
+            "mediaTweets": 30,
+            "tweets": 205
+          },
+          "verification": {
+            "verified": false
+          },
+          "website": {
+            "url": ""
+          }
+        }
+      }
+    },
+    "editControl": {
+      "editTweetIds": [
+        "2128830070928421327"
+      ],
+      "editableUntilMsecs": "1796391215000",
+      "editsRemaining": "5",
+      "isEditEligible": true
+    },
+    "grokAnalysisButton": true,
+    "grokAnnotations": {
+      "isImageEditableByGrok": false
+    },
+    "grokTranslatedPostWithAvailability": {
+      "isAvailable": false
+    },
+    "hasBirdwatchNotes": false,
+    "isTranslatable": true,
+    "legacy": {
+      "bookmarkCount": 0,
+      "bookmarked": false,
+      "conversationIdStr": "2128830070928421327",
+      "createdAt": "Fri Dec 04 12:33:35 +0000 2026",
+      "displayTextRange": [
+        0,
+        13
+      ],
+      "entities": {},
+      "favoriteCount": 3,
+      "favorited": false,
+      "fullText": "来世は名大工学部に行きたい",
+      "idStr": "2128830070928421327",
+      "isQuoteStatus": false,
+      "lang": "ja",
+      "quoteCount": 0,
+      "replyCount": 0,
+      "retweetCount": 0,
+      "retweeted": false,
+      "userIdStr": "1966785609529483264"
+    },
+    "restId": "2128830070928421327",
+    "unmentionData": {},
+    "views": {
+      "count": "154",
+      "state": "EnabledWithCount"
+    }
+  },
+  "user": {
+    "typename": "User",
+    "actionCounts": {
+      "favoritesCount": 642
+    },
+    "affiliatesHighlightedLabel": {},
+    "avatar": {
+      "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+    },
+    "banner": {
+      "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+    },
+    "core": {
+      "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+      "name": "教養人",
+      "screenName": "299792457_"
+    },
+    "followRequestSent": false,
+    "hasGraduatedAccess": true,
+    "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+    "isBlueVerified": false,
+    "location": {
+      "location": ""
+    },
+    "mediaPermissions": {
+      "canMediaTag": false
+    },
+    "notificationsSettings": {
+      "notificationsEnabled": false
+    },
+    "parodyCommentaryFanLabel": "None",
+    "pinnedItems": {
+      "tweetIdsStr": [
+        "2083383324878471254"
+      ]
+    },
+    "possiblySensitive": false,
+    "privacy": {
+      "_protected": false
+    },
+    "profileBio": {
+      "description": "みんなのフレネミー",
+      "entities": {
+        "description": {}
+      }
+    },
+    "profileDescriptionLanguage": "ja",
+    "profileImageShape": "Circle",
+    "profileMetadata": {
+      "profileInterstitialType": ""
+    },
+    "profileTranslation": {
+      "translatorType": "none"
+    },
+    "relationshipCounts": {
+      "followers": 43,
+      "following": 43
+    },
+    "relationshipPerspectives": {
+      "blockedBy": false,
+      "blocking": false,
+      "followedBy": false,
+      "following": false,
+      "liveFollowing": false,
+      "muting": false
+    },
+    "restId": "1966785609529483264",
+    "superFollowEligible": false,
+    "superFollowedBy": false,
+    "superFollowing": false,
+    "tweetCounts": {
+      "mediaTweets": 30,
+      "tweets": 205
+    },
+    "verification": {
+      "verified": false
+    },
+    "website": {
+      "url": ""
+    }
+  },
+  "replies": []
+}
