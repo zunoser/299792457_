@@ -1,0 +1,1041 @@
+{
+  "raw": {
+    "result": {
+      "typename": "Tweet",
+      "cashtagAttachments": [],
+      "core": {
+        "userResults": {
+          "result": {
+            "typename": "User",
+            "actionCounts": {
+              "favoritesCount": 644
+            },
+            "affiliatesHighlightedLabel": {},
+            "avatar": {
+              "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+            },
+            "banner": {
+              "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+            },
+            "core": {
+              "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+              "name": "教養人",
+              "screenName": "299792457_"
+            },
+            "followRequestSent": false,
+            "hasGraduatedAccess": true,
+            "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+            "isBlueVerified": false,
+            "location": {
+              "location": ""
+            },
+            "mediaPermissions": {
+              "canMediaTag": false
+            },
+            "notificationsSettings": {
+              "notificationsEnabled": false
+            },
+            "parodyCommentaryFanLabel": "None",
+            "pinnedItems": {
+              "tweetIdsStr": [
+                "2083383324878471254"
+              ]
+            },
+            "possiblySensitive": false,
+            "privacy": {
+              "_protected": false
+            },
+            "profileBio": {
+              "description": "フレネミー",
+              "entities": {
+                "description": {}
+              }
+            },
+            "profileDescriptionLanguage": "ja",
+            "profileImageShape": "Circle",
+            "profileMetadata": {
+              "profileInterstitialType": ""
+            },
+            "profileTranslation": {
+              "translatorType": "none"
+            },
+            "relationshipCounts": {
+              "followers": 44,
+              "following": 43
+            },
+            "relationshipPerspectives": {
+              "blockedBy": false,
+              "blocking": false,
+              "followedBy": false,
+              "following": false,
+              "liveFollowing": false,
+              "muting": false
+            },
+            "restId": "1966785609529483264",
+            "superFollowEligible": false,
+            "superFollowedBy": false,
+            "superFollowing": false,
+            "tweetCounts": {
+              "mediaTweets": 30,
+              "tweets": 206
+            },
+            "verification": {
+              "verified": false
+            },
+            "website": {
+              "url": ""
+            }
+          }
+        }
+      },
+      "editControl": {
+        "editTweetIds": [
+          "2129155272124113054"
+        ],
+        "editableUntilMsecs": "1796468749000",
+        "editsRemaining": "5",
+        "isEditEligible": true
+      },
+      "grokAnalysisButton": true,
+      "grokAnnotations": {
+        "isImageEditableByGrok": false
+      },
+      "grokTranslatedPostWithAvailability": {
+        "isAvailable": false
+      },
+      "hasBirdwatchNotes": false,
+      "isTranslatable": true,
+      "legacy": {
+        "bookmarkCount": 0,
+        "bookmarked": false,
+        "conversationIdStr": "2129155272124113054",
+        "createdAt": "Sat Dec 05 10:05:49 +0000 2026",
+        "displayTextRange": [
+          0,
+          9
+        ],
+        "entities": {},
+        "favoriteCount": 2,
+        "favorited": false,
+        "fullText": "これガチで俺が原因",
+        "idStr": "2129155272124113054",
+        "isQuoteStatus": true,
+        "lang": "ja",
+        "quoteCount": 0,
+        "quotedStatusIdStr": "2129087155331031364",
+        "quotedStatusPermalink": {
+          "display": "x.com/Kyomesuke/stat…",
+          "expanded": "https://twitter.com/Kyomesuke/status/2129087155331031364",
+          "url": "https://t.co/BU5OCeXIJi"
+        },
+        "replyCount": 0,
+        "retweetCount": 0,
+        "retweeted": false,
+        "userIdStr": "1966785609529483264"
+      },
+      "quotedStatusResult": {
+        "result": {
+          "typename": "Tweet",
+          "core": {
+            "userResults": {
+              "result": {
+                "typename": "User",
+                "actionCounts": {
+                  "favoritesCount": 88892
+                },
+                "affiliatesHighlightedLabel": {},
+                "avatar": {
+                  "imageUrl": "https://pbs.twimg.com/profile_images/1702156363428978688/69xQsMBy_normal.jpg"
+                },
+                "banner": {
+                  "imageUrl": "https://pbs.twimg.com/profile_banners/341807753/1781537299"
+                },
+                "core": {
+                  "createdAt": "Mon Jul 25 00:28:13 +0000 2011",
+                  "name": "Kyome𓅹",
+                  "screenName": "Kyomesuke"
+                },
+                "followRequestSent": false,
+                "hasGraduatedAccess": true,
+                "id": "VXNlcjozNDE4MDc3NTM=",
+                "isBlueVerified": false,
+                "location": {
+                  "location": "月面"
+                },
+                "mediaPermissions": {
+                  "canMediaTag": false
+                },
+                "notificationsSettings": {
+                  "notificationsEnabled": false
+                },
+                "parodyCommentaryFanLabel": "None",
+                "pinnedItems": {
+                  "tweetIdsStr": [
+                    "2077229382196961682"
+                  ]
+                },
+                "possiblySensitive": false,
+                "privacy": {
+                  "_protected": false
+                },
+                "profileBio": {
+                  "description": "I'm a macOS app developer. RunCat. I love beagles and puzzles, 3D printer, yo-yo🪀, OVERLOAD, HIMEHINA. ノリ感140",
+                  "entities": {
+                    "description": {},
+                    "url": {
+                      "urls": [
+                        {
+                          "displayUrl": "kyome.io",
+                          "expandedUrl": "https://kyome.io",
+                          "indices": [
+                            0,
+                            23
+                          ],
+                          "url": "https://t.co/h7vPNRklel"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "profileDescriptionLanguage": "en",
+                "profileImageShape": "Circle",
+                "profileMetadata": {
+                  "profileInterstitialType": ""
+                },
+                "profileTranslation": {
+                  "translatorType": "none"
+                },
+                "relationshipCounts": {
+                  "followers": 4875,
+                  "following": 260
+                },
+                "relationshipPerspectives": {
+                  "blockedBy": false,
+                  "blocking": false,
+                  "followedBy": false,
+                  "following": false,
+                  "liveFollowing": false,
+                  "muting": false
+                },
+                "restId": "341807753",
+                "superFollowEligible": false,
+                "superFollowedBy": false,
+                "superFollowing": false,
+                "tweetCounts": {
+                  "mediaTweets": 6010,
+                  "tweets": 69640
+                },
+                "verification": {
+                  "verified": false
+                },
+                "website": {
+                  "url": "https://t.co/h7vPNRklel"
+                }
+              }
+            }
+          },
+          "editControl": {
+            "editTweetIds": [
+              "2129087155331031364"
+            ],
+            "editableUntilMsecs": "1796452509000",
+            "editsRemaining": "5",
+            "isEditEligible": true
+          },
+          "grokAnalysisButton": true,
+          "grokTranslatedPostWithAvailability": {
+            "isAvailable": false
+          },
+          "hasBirdwatchNotes": false,
+          "isTranslatable": true,
+          "legacy": {
+            "bookmarkCount": 0,
+            "bookmarked": false,
+            "conversationIdStr": "2129087155331031364",
+            "createdAt": "Sat Dec 05 05:35:09 +0000 2026",
+            "displayTextRange": [
+              0,
+              41
+            ],
+            "entities": {},
+            "favoriteCount": 8,
+            "favorited": false,
+            "fullText": "なんで小便器の床周りっていつも汚れてんの？そんなに尿を解き放つの下手な人いんの…？",
+            "idStr": "2129087155331031364",
+            "isQuoteStatus": false,
+            "lang": "ja",
+            "quoteCount": 1,
+            "replyCount": 1,
+            "retweetCount": 0,
+            "retweeted": false,
+            "userIdStr": "341807753"
+          },
+          "restId": "2129087155331031364",
+          "unmentionData": {},
+          "views": {
+            "count": "1247",
+            "state": "EnabledWithCount"
+          }
+        }
+      },
+      "restId": "2129155272124113054",
+      "unmentionData": {},
+      "views": {
+        "count": "44",
+        "state": "EnabledWithCount"
+      }
+    }
+  },
+  "tweet": {
+    "typename": "Tweet",
+    "cashtagAttachments": [],
+    "core": {
+      "userResults": {
+        "result": {
+          "typename": "User",
+          "actionCounts": {
+            "favoritesCount": 644
+          },
+          "affiliatesHighlightedLabel": {},
+          "avatar": {
+            "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+          },
+          "banner": {
+            "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+          },
+          "core": {
+            "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+            "name": "教養人",
+            "screenName": "299792457_"
+          },
+          "followRequestSent": false,
+          "hasGraduatedAccess": true,
+          "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+          "isBlueVerified": false,
+          "location": {
+            "location": ""
+          },
+          "mediaPermissions": {
+            "canMediaTag": false
+          },
+          "notificationsSettings": {
+            "notificationsEnabled": false
+          },
+          "parodyCommentaryFanLabel": "None",
+          "pinnedItems": {
+            "tweetIdsStr": [
+              "2083383324878471254"
+            ]
+          },
+          "possiblySensitive": false,
+          "privacy": {
+            "_protected": false
+          },
+          "profileBio": {
+            "description": "フレネミー",
+            "entities": {
+              "description": {}
+            }
+          },
+          "profileDescriptionLanguage": "ja",
+          "profileImageShape": "Circle",
+          "profileMetadata": {
+            "profileInterstitialType": ""
+          },
+          "profileTranslation": {
+            "translatorType": "none"
+          },
+          "relationshipCounts": {
+            "followers": 44,
+            "following": 43
+          },
+          "relationshipPerspectives": {
+            "blockedBy": false,
+            "blocking": false,
+            "followedBy": false,
+            "following": false,
+            "liveFollowing": false,
+            "muting": false
+          },
+          "restId": "1966785609529483264",
+          "superFollowEligible": false,
+          "superFollowedBy": false,
+          "superFollowing": false,
+          "tweetCounts": {
+            "mediaTweets": 30,
+            "tweets": 206
+          },
+          "verification": {
+            "verified": false
+          },
+          "website": {
+            "url": ""
+          }
+        }
+      }
+    },
+    "editControl": {
+      "editTweetIds": [
+        "2129155272124113054"
+      ],
+      "editableUntilMsecs": "1796468749000",
+      "editsRemaining": "5",
+      "isEditEligible": true
+    },
+    "grokAnalysisButton": true,
+    "grokAnnotations": {
+      "isImageEditableByGrok": false
+    },
+    "grokTranslatedPostWithAvailability": {
+      "isAvailable": false
+    },
+    "hasBirdwatchNotes": false,
+    "isTranslatable": true,
+    "legacy": {
+      "bookmarkCount": 0,
+      "bookmarked": false,
+      "conversationIdStr": "2129155272124113054",
+      "createdAt": "Sat Dec 05 10:05:49 +0000 2026",
+      "displayTextRange": [
+        0,
+        9
+      ],
+      "entities": {},
+      "favoriteCount": 2,
+      "favorited": false,
+      "fullText": "これガチで俺が原因",
+      "idStr": "2129155272124113054",
+      "isQuoteStatus": true,
+      "lang": "ja",
+      "quoteCount": 0,
+      "quotedStatusIdStr": "2129087155331031364",
+      "quotedStatusPermalink": {
+        "display": "x.com/Kyomesuke/stat…",
+        "expanded": "https://twitter.com/Kyomesuke/status/2129087155331031364",
+        "url": "https://t.co/BU5OCeXIJi"
+      },
+      "replyCount": 0,
+      "retweetCount": 0,
+      "retweeted": false,
+      "userIdStr": "1966785609529483264"
+    },
+    "quotedStatusResult": {
+      "result": {
+        "typename": "Tweet",
+        "core": {
+          "userResults": {
+            "result": {
+              "typename": "User",
+              "actionCounts": {
+                "favoritesCount": 88892
+              },
+              "affiliatesHighlightedLabel": {},
+              "avatar": {
+                "imageUrl": "https://pbs.twimg.com/profile_images/1702156363428978688/69xQsMBy_normal.jpg"
+              },
+              "banner": {
+                "imageUrl": "https://pbs.twimg.com/profile_banners/341807753/1781537299"
+              },
+              "core": {
+                "createdAt": "Mon Jul 25 00:28:13 +0000 2011",
+                "name": "Kyome𓅹",
+                "screenName": "Kyomesuke"
+              },
+              "followRequestSent": false,
+              "hasGraduatedAccess": true,
+              "id": "VXNlcjozNDE4MDc3NTM=",
+              "isBlueVerified": false,
+              "location": {
+                "location": "月面"
+              },
+              "mediaPermissions": {
+                "canMediaTag": false
+              },
+              "notificationsSettings": {
+                "notificationsEnabled": false
+              },
+              "parodyCommentaryFanLabel": "None",
+              "pinnedItems": {
+                "tweetIdsStr": [
+                  "2077229382196961682"
+                ]
+              },
+              "possiblySensitive": false,
+              "privacy": {
+                "_protected": false
+              },
+              "profileBio": {
+                "description": "I'm a macOS app developer. RunCat. I love beagles and puzzles, 3D printer, yo-yo🪀, OVERLOAD, HIMEHINA. ノリ感140",
+                "entities": {
+                  "description": {},
+                  "url": {
+                    "urls": [
+                      {
+                        "displayUrl": "kyome.io",
+                        "expandedUrl": "https://kyome.io",
+                        "indices": [
+                          0,
+                          23
+                        ],
+                        "url": "https://t.co/h7vPNRklel"
+                      }
+                    ]
+                  }
+                }
+              },
+              "profileDescriptionLanguage": "en",
+              "profileImageShape": "Circle",
+              "profileMetadata": {
+                "profileInterstitialType": ""
+              },
+              "profileTranslation": {
+                "translatorType": "none"
+              },
+              "relationshipCounts": {
+                "followers": 4875,
+                "following": 260
+              },
+              "relationshipPerspectives": {
+                "blockedBy": false,
+                "blocking": false,
+                "followedBy": false,
+                "following": false,
+                "liveFollowing": false,
+                "muting": false
+              },
+              "restId": "341807753",
+              "superFollowEligible": false,
+              "superFollowedBy": false,
+              "superFollowing": false,
+              "tweetCounts": {
+                "mediaTweets": 6010,
+                "tweets": 69640
+              },
+              "verification": {
+                "verified": false
+              },
+              "website": {
+                "url": "https://t.co/h7vPNRklel"
+              }
+            }
+          }
+        },
+        "editControl": {
+          "editTweetIds": [
+            "2129087155331031364"
+          ],
+          "editableUntilMsecs": "1796452509000",
+          "editsRemaining": "5",
+          "isEditEligible": true
+        },
+        "grokAnalysisButton": true,
+        "grokTranslatedPostWithAvailability": {
+          "isAvailable": false
+        },
+        "hasBirdwatchNotes": false,
+        "isTranslatable": true,
+        "legacy": {
+          "bookmarkCount": 0,
+          "bookmarked": false,
+          "conversationIdStr": "2129087155331031364",
+          "createdAt": "Sat Dec 05 05:35:09 +0000 2026",
+          "displayTextRange": [
+            0,
+            41
+          ],
+          "entities": {},
+          "favoriteCount": 8,
+          "favorited": false,
+          "fullText": "なんで小便器の床周りっていつも汚れてんの？そんなに尿を解き放つの下手な人いんの…？",
+          "idStr": "2129087155331031364",
+          "isQuoteStatus": false,
+          "lang": "ja",
+          "quoteCount": 1,
+          "replyCount": 1,
+          "retweetCount": 0,
+          "retweeted": false,
+          "userIdStr": "341807753"
+        },
+        "restId": "2129087155331031364",
+        "unmentionData": {},
+        "views": {
+          "count": "1247",
+          "state": "EnabledWithCount"
+        }
+      }
+    },
+    "restId": "2129155272124113054",
+    "unmentionData": {},
+    "views": {
+      "count": "44",
+      "state": "EnabledWithCount"
+    }
+  },
+  "user": {
+    "typename": "User",
+    "actionCounts": {
+      "favoritesCount": 644
+    },
+    "affiliatesHighlightedLabel": {},
+    "avatar": {
+      "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+    },
+    "banner": {
+      "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+    },
+    "core": {
+      "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+      "name": "教養人",
+      "screenName": "299792457_"
+    },
+    "followRequestSent": false,
+    "hasGraduatedAccess": true,
+    "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+    "isBlueVerified": false,
+    "location": {
+      "location": ""
+    },
+    "mediaPermissions": {
+      "canMediaTag": false
+    },
+    "notificationsSettings": {
+      "notificationsEnabled": false
+    },
+    "parodyCommentaryFanLabel": "None",
+    "pinnedItems": {
+      "tweetIdsStr": [
+        "2083383324878471254"
+      ]
+    },
+    "possiblySensitive": false,
+    "privacy": {
+      "_protected": false
+    },
+    "profileBio": {
+      "description": "フレネミー",
+      "entities": {
+        "description": {}
+      }
+    },
+    "profileDescriptionLanguage": "ja",
+    "profileImageShape": "Circle",
+    "profileMetadata": {
+      "profileInterstitialType": ""
+    },
+    "profileTranslation": {
+      "translatorType": "none"
+    },
+    "relationshipCounts": {
+      "followers": 44,
+      "following": 43
+    },
+    "relationshipPerspectives": {
+      "blockedBy": false,
+      "blocking": false,
+      "followedBy": false,
+      "following": false,
+      "liveFollowing": false,
+      "muting": false
+    },
+    "restId": "1966785609529483264",
+    "superFollowEligible": false,
+    "superFollowedBy": false,
+    "superFollowing": false,
+    "tweetCounts": {
+      "mediaTweets": 30,
+      "tweets": 206
+    },
+    "verification": {
+      "verified": false
+    },
+    "website": {
+      "url": ""
+    }
+  },
+  "replies": [],
+  "quoted": {
+    "raw": {
+      "result": {
+        "typename": "Tweet",
+        "core": {
+          "userResults": {
+            "result": {
+              "typename": "User",
+              "actionCounts": {
+                "favoritesCount": 88892
+              },
+              "affiliatesHighlightedLabel": {},
+              "avatar": {
+                "imageUrl": "https://pbs.twimg.com/profile_images/1702156363428978688/69xQsMBy_normal.jpg"
+              },
+              "banner": {
+                "imageUrl": "https://pbs.twimg.com/profile_banners/341807753/1781537299"
+              },
+              "core": {
+                "createdAt": "Mon Jul 25 00:28:13 +0000 2011",
+                "name": "Kyome𓅹",
+                "screenName": "Kyomesuke"
+              },
+              "followRequestSent": false,
+              "hasGraduatedAccess": true,
+              "id": "VXNlcjozNDE4MDc3NTM=",
+              "isBlueVerified": false,
+              "location": {
+                "location": "月面"
+              },
+              "mediaPermissions": {
+                "canMediaTag": false
+              },
+              "notificationsSettings": {
+                "notificationsEnabled": false
+              },
+              "parodyCommentaryFanLabel": "None",
+              "pinnedItems": {
+                "tweetIdsStr": [
+                  "2077229382196961682"
+                ]
+              },
+              "possiblySensitive": false,
+              "privacy": {
+                "_protected": false
+              },
+              "profileBio": {
+                "description": "I'm a macOS app developer. RunCat. I love beagles and puzzles, 3D printer, yo-yo🪀, OVERLOAD, HIMEHINA. ノリ感140",
+                "entities": {
+                  "description": {},
+                  "url": {
+                    "urls": [
+                      {
+                        "displayUrl": "kyome.io",
+                        "expandedUrl": "https://kyome.io",
+                        "indices": [
+                          0,
+                          23
+                        ],
+                        "url": "https://t.co/h7vPNRklel"
+                      }
+                    ]
+                  }
+                }
+              },
+              "profileDescriptionLanguage": "en",
+              "profileImageShape": "Circle",
+              "profileMetadata": {
+                "profileInterstitialType": ""
+              },
+              "profileTranslation": {
+                "translatorType": "none"
+              },
+              "relationshipCounts": {
+                "followers": 4875,
+                "following": 260
+              },
+              "relationshipPerspectives": {
+                "blockedBy": false,
+                "blocking": false,
+                "followedBy": false,
+                "following": false,
+                "liveFollowing": false,
+                "muting": false
+              },
+              "restId": "341807753",
+              "superFollowEligible": false,
+              "superFollowedBy": false,
+              "superFollowing": false,
+              "tweetCounts": {
+                "mediaTweets": 6010,
+                "tweets": 69640
+              },
+              "verification": {
+                "verified": false
+              },
+              "website": {
+                "url": "https://t.co/h7vPNRklel"
+              }
+            }
+          }
+        },
+        "editControl": {
+          "editTweetIds": [
+            "2129087155331031364"
+          ],
+          "editableUntilMsecs": "1796452509000",
+          "editsRemaining": "5",
+          "isEditEligible": true
+        },
+        "grokAnalysisButton": true,
+        "grokTranslatedPostWithAvailability": {
+          "isAvailable": false
+        },
+        "hasBirdwatchNotes": false,
+        "isTranslatable": true,
+        "legacy": {
+          "bookmarkCount": 0,
+          "bookmarked": false,
+          "conversationIdStr": "2129087155331031364",
+          "createdAt": "Sat Dec 05 05:35:09 +0000 2026",
+          "displayTextRange": [
+            0,
+            41
+          ],
+          "entities": {},
+          "favoriteCount": 8,
+          "favorited": false,
+          "fullText": "なんで小便器の床周りっていつも汚れてんの？そんなに尿を解き放つの下手な人いんの…？",
+          "idStr": "2129087155331031364",
+          "isQuoteStatus": false,
+          "lang": "ja",
+          "quoteCount": 1,
+          "replyCount": 1,
+          "retweetCount": 0,
+          "retweeted": false,
+          "userIdStr": "341807753"
+        },
+        "restId": "2129087155331031364",
+        "unmentionData": {},
+        "views": {
+          "count": "1247",
+          "state": "EnabledWithCount"
+        }
+      }
+    },
+    "tweet": {
+      "typename": "Tweet",
+      "core": {
+        "userResults": {
+          "result": {
+            "typename": "User",
+            "actionCounts": {
+              "favoritesCount": 88892
+            },
+            "affiliatesHighlightedLabel": {},
+            "avatar": {
+              "imageUrl": "https://pbs.twimg.com/profile_images/1702156363428978688/69xQsMBy_normal.jpg"
+            },
+            "banner": {
+              "imageUrl": "https://pbs.twimg.com/profile_banners/341807753/1781537299"
+            },
+            "core": {
+              "createdAt": "Mon Jul 25 00:28:13 +0000 2011",
+              "name": "Kyome𓅹",
+              "screenName": "Kyomesuke"
+            },
+            "followRequestSent": false,
+            "hasGraduatedAccess": true,
+            "id": "VXNlcjozNDE4MDc3NTM=",
+            "isBlueVerified": false,
+            "location": {
+              "location": "月面"
+            },
+            "mediaPermissions": {
+              "canMediaTag": false
+            },
+            "notificationsSettings": {
+              "notificationsEnabled": false
+            },
+            "parodyCommentaryFanLabel": "None",
+            "pinnedItems": {
+              "tweetIdsStr": [
+                "2077229382196961682"
+              ]
+            },
+            "possiblySensitive": false,
+            "privacy": {
+              "_protected": false
+            },
+            "profileBio": {
+              "description": "I'm a macOS app developer. RunCat. I love beagles and puzzles, 3D printer, yo-yo🪀, OVERLOAD, HIMEHINA. ノリ感140",
+              "entities": {
+                "description": {},
+                "url": {
+                  "urls": [
+                    {
+                      "displayUrl": "kyome.io",
+                      "expandedUrl": "https://kyome.io",
+                      "indices": [
+                        0,
+                        23
+                      ],
+                      "url": "https://t.co/h7vPNRklel"
+                    }
+                  ]
+                }
+              }
+            },
+            "profileDescriptionLanguage": "en",
+            "profileImageShape": "Circle",
+            "profileMetadata": {
+              "profileInterstitialType": ""
+            },
+            "profileTranslation": {
+              "translatorType": "none"
+            },
+            "relationshipCounts": {
+              "followers": 4875,
+              "following": 260
+            },
+            "relationshipPerspectives": {
+              "blockedBy": false,
+              "blocking": false,
+              "followedBy": false,
+              "following": false,
+              "liveFollowing": false,
+              "muting": false
+            },
+            "restId": "341807753",
+            "superFollowEligible": false,
+            "superFollowedBy": false,
+            "superFollowing": false,
+            "tweetCounts": {
+              "mediaTweets": 6010,
+              "tweets": 69640
+            },
+            "verification": {
+              "verified": false
+            },
+            "website": {
+              "url": "https://t.co/h7vPNRklel"
+            }
+          }
+        }
+      },
+      "editControl": {
+        "editTweetIds": [
+          "2129087155331031364"
+        ],
+        "editableUntilMsecs": "1796452509000",
+        "editsRemaining": "5",
+        "isEditEligible": true
+      },
+      "grokAnalysisButton": true,
+      "grokTranslatedPostWithAvailability": {
+        "isAvailable": false
+      },
+      "hasBirdwatchNotes": false,
+      "isTranslatable": true,
+      "legacy": {
+        "bookmarkCount": 0,
+        "bookmarked": false,
+        "conversationIdStr": "2129087155331031364",
+        "createdAt": "Sat Dec 05 05:35:09 +0000 2026",
+        "displayTextRange": [
+          0,
+          41
+        ],
+        "entities": {},
+        "favoriteCount": 8,
+        "favorited": false,
+        "fullText": "なんで小便器の床周りっていつも汚れてんの？そんなに尿を解き放つの下手な人いんの…？",
+        "idStr": "2129087155331031364",
+        "isQuoteStatus": false,
+        "lang": "ja",
+        "quoteCount": 1,
+        "replyCount": 1,
+        "retweetCount": 0,
+        "retweeted": false,
+        "userIdStr": "341807753"
+      },
+      "restId": "2129087155331031364",
+      "unmentionData": {},
+      "views": {
+        "count": "1247",
+        "state": "EnabledWithCount"
+      }
+    },
+    "user": {
+      "typename": "User",
+      "actionCounts": {
+        "favoritesCount": 88892
+      },
+      "affiliatesHighlightedLabel": {},
+      "avatar": {
+        "imageUrl": "https://pbs.twimg.com/profile_images/1702156363428978688/69xQsMBy_normal.jpg"
+      },
+      "banner": {
+        "imageUrl": "https://pbs.twimg.com/profile_banners/341807753/1781537299"
+      },
+      "core": {
+        "createdAt": "Mon Jul 25 00:28:13 +0000 2011",
+        "name": "Kyome𓅹",
+        "screenName": "Kyomesuke"
+      },
+      "followRequestSent": false,
+      "hasGraduatedAccess": true,
+      "id": "VXNlcjozNDE4MDc3NTM=",
+      "isBlueVerified": false,
+      "location": {
+        "location": "月面"
+      },
+      "mediaPermissions": {
+        "canMediaTag": false
+      },
+      "notificationsSettings": {
+        "notificationsEnabled": false
+      },
+      "parodyCommentaryFanLabel": "None",
+      "pinnedItems": {
+        "tweetIdsStr": [
+          "2077229382196961682"
+        ]
+      },
+      "possiblySensitive": false,
+      "privacy": {
+        "_protected": false
+      },
+      "profileBio": {
+        "description": "I'm a macOS app developer. RunCat. I love beagles and puzzles, 3D printer, yo-yo🪀, OVERLOAD, HIMEHINA. ノリ感140",
+        "entities": {
+          "description": {},
+          "url": {
+            "urls": [
+              {
+                "displayUrl": "kyome.io",
+                "expandedUrl": "https://kyome.io",
+                "indices": [
+                  0,
+                  23
+                ],
+                "url": "https://t.co/h7vPNRklel"
+              }
+            ]
+          }
+        }
+      },
+      "profileDescriptionLanguage": "en",
+      "profileImageShape": "Circle",
+      "profileMetadata": {
+        "profileInterstitialType": ""
+      },
+      "profileTranslation": {
+        "translatorType": "none"
+      },
+      "relationshipCounts": {
+        "followers": 4875,
+        "following": 260
+      },
+      "relationshipPerspectives": {
+        "blockedBy": false,
+        "blocking": false,
+        "followedBy": false,
+        "following": false,
+        "liveFollowing": false,
+        "muting": false
+      },
+      "restId": "341807753",
+      "superFollowEligible": false,
+      "superFollowedBy": false,
+      "superFollowing": false,
+      "tweetCounts": {
+        "mediaTweets": 6010,
+        "tweets": 69640
+      },
+      "verification": {
+        "verified": false
+      },
+      "website": {
+        "url": "https://t.co/h7vPNRklel"
+      }
+    },
+    "replies": []
+  }
+}
