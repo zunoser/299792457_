@@ -1,0 +1,1152 @@
+{
+  "raw": {
+    "result": {
+      "typename": "Tweet",
+      "cashtagAttachments": [],
+      "core": {
+        "userResults": {
+          "result": {
+            "typename": "User",
+            "actionCounts": {
+              "favoritesCount": 651
+            },
+            "affiliatesHighlightedLabel": {},
+            "avatar": {
+              "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+            },
+            "banner": {
+              "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+            },
+            "core": {
+              "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+              "name": "教養人",
+              "screenName": "299792457_"
+            },
+            "followRequestSent": false,
+            "hasGraduatedAccess": true,
+            "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+            "isBlueVerified": false,
+            "location": {
+              "location": ""
+            },
+            "mediaPermissions": {
+              "canMediaTag": false
+            },
+            "notificationsSettings": {
+              "notificationsEnabled": false
+            },
+            "parodyCommentaryFanLabel": "None",
+            "pinnedItems": {
+              "tweetIdsStr": [
+                "2083383324878471254"
+              ]
+            },
+            "possiblySensitive": false,
+            "privacy": {
+              "_protected": false
+            },
+            "profileBio": {
+              "description": "フレネミー",
+              "entities": {
+                "description": {}
+              }
+            },
+            "profileDescriptionLanguage": "ja",
+            "profileImageShape": "Circle",
+            "profileMetadata": {
+              "profileInterstitialType": ""
+            },
+            "profileTranslation": {
+              "translatorType": "none"
+            },
+            "relationshipCounts": {
+              "followers": 45,
+              "following": 50
+            },
+            "relationshipPerspectives": {
+              "blockedBy": false,
+              "blocking": false,
+              "followedBy": false,
+              "following": false,
+              "liveFollowing": false,
+              "muting": false
+            },
+            "restId": "1966785609529483264",
+            "superFollowEligible": false,
+            "superFollowedBy": false,
+            "superFollowing": false,
+            "tweetCounts": {
+              "mediaTweets": 32,
+              "tweets": 213
+            },
+            "verification": {
+              "verified": false
+            },
+            "website": {
+              "url": ""
+            }
+          }
+        }
+      },
+      "editControl": {
+        "editTweetIds": [
+          "2131658232963928318"
+        ],
+        "editableUntilMsecs": "1797065501000",
+        "editsRemaining": "5",
+        "isEditEligible": true
+      },
+      "grokAnalysisButton": true,
+      "grokAnnotations": {},
+      "grokTranslatedPostWithAvailability": {
+        "isAvailable": false
+      },
+      "hasBirdwatchNotes": false,
+      "isTranslatable": true,
+      "legacy": {
+        "bookmarkCount": 0,
+        "bookmarked": false,
+        "conversationIdStr": "2131658232963928318",
+        "createdAt": "Sat Dec 12 07:51:41 +0000 2026",
+        "displayTextRange": [
+          0,
+          28
+        ],
+        "entities": {
+          "media": [
+            {
+              "allowDownloadStatus": {
+                "allowDownload": true
+              },
+              "displayUrl": "pic.x.com/zSFtnYLP4k",
+              "expandedUrl": "https://x.com/299792457_/status/2131658232963928318/photo/1",
+              "extMediaAvailability": {
+                "status": "Available"
+              },
+              "features": {
+                "large": {
+                  "faces": [
+                    {
+                      "h": 218,
+                      "w": 218,
+                      "x": 756,
+                      "y": 398
+                    },
+                    {
+                      "h": 272,
+                      "w": 272,
+                      "x": 694,
+                      "y": 760
+                    },
+                    {
+                      "h": 512,
+                      "w": 512,
+                      "x": 444,
+                      "y": 924
+                    },
+                    {
+                      "h": 890,
+                      "w": 890,
+                      "x": 52,
+                      "y": 52
+                    }
+                  ]
+                },
+                "medium": {
+                  "faces": [
+                    {
+                      "h": 127,
+                      "w": 127,
+                      "x": 442,
+                      "y": 233
+                    },
+                    {
+                      "h": 159,
+                      "w": 159,
+                      "x": 406,
+                      "y": 445
+                    },
+                    {
+                      "h": 300,
+                      "w": 300,
+                      "x": 260,
+                      "y": 541
+                    },
+                    {
+                      "h": 521,
+                      "w": 521,
+                      "x": 30,
+                      "y": 30
+                    }
+                  ]
+                },
+                "orig": {
+                  "faces": [
+                    {
+                      "h": 218,
+                      "w": 218,
+                      "x": 756,
+                      "y": 398
+                    },
+                    {
+                      "h": 272,
+                      "w": 272,
+                      "x": 694,
+                      "y": 760
+                    },
+                    {
+                      "h": 512,
+                      "w": 512,
+                      "x": 444,
+                      "y": 924
+                    },
+                    {
+                      "h": 890,
+                      "w": 890,
+                      "x": 52,
+                      "y": 52
+                    }
+                  ]
+                },
+                "small": {
+                  "faces": [
+                    {
+                      "h": 72,
+                      "w": 72,
+                      "x": 251,
+                      "y": 132
+                    },
+                    {
+                      "h": 90,
+                      "w": 90,
+                      "x": 230,
+                      "y": 252
+                    },
+                    {
+                      "h": 170,
+                      "w": 170,
+                      "x": 147,
+                      "y": 306
+                    },
+                    {
+                      "h": 295,
+                      "w": 295,
+                      "x": 17,
+                      "y": 17
+                    }
+                  ]
+                }
+              },
+              "idStr": "2131658227641425920",
+              "indices": [
+                29,
+                52
+              ],
+              "mediaKey": "3_2131658227641425920",
+              "mediaResults": {
+                "result": {
+                  "mediaKey": "3_2131658227641425920"
+                }
+              },
+              "mediaUrlHttps": "https://pbs.twimg.com/media/HZUr3TEbIAAWdXC.jpg",
+              "originalInfo": {
+                "focusRects": [
+                  {
+                    "h": 860,
+                    "w": 1536,
+                    "x": 0,
+                    "y": 1157
+                  },
+                  {
+                    "h": 1536,
+                    "w": 1536,
+                    "x": 0,
+                    "y": 512
+                  },
+                  {
+                    "h": 1751,
+                    "w": 1536,
+                    "x": 0,
+                    "y": 297
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1024,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1536,
+                    "x": 0,
+                    "y": 0
+                  }
+                ],
+                "height": 2048,
+                "width": 1536
+              },
+              "sizes": {
+                "large": {
+                  "h": 2048,
+                  "resize": "fit",
+                  "w": 1536
+                },
+                "medium": {
+                  "h": 1200,
+                  "resize": "fit",
+                  "w": 900
+                },
+                "small": {
+                  "h": 680,
+                  "resize": "fit",
+                  "w": 510
+                },
+                "thumb": {
+                  "h": 150,
+                  "resize": "crop",
+                  "w": 150
+                }
+              },
+              "type": "photo",
+              "url": "https://t.co/zSFtnYLP4k"
+            }
+          ]
+        },
+        "extendedEntities": {
+          "media": [
+            {
+              "allowDownloadStatus": {
+                "allowDownload": true
+              },
+              "displayUrl": "pic.x.com/zSFtnYLP4k",
+              "expandedUrl": "https://x.com/299792457_/status/2131658232963928318/photo/1",
+              "extMediaAvailability": {
+                "status": "Available"
+              },
+              "features": {
+                "large": {
+                  "faces": [
+                    {
+                      "h": 218,
+                      "w": 218,
+                      "x": 756,
+                      "y": 398
+                    },
+                    {
+                      "h": 272,
+                      "w": 272,
+                      "x": 694,
+                      "y": 760
+                    },
+                    {
+                      "h": 512,
+                      "w": 512,
+                      "x": 444,
+                      "y": 924
+                    },
+                    {
+                      "h": 890,
+                      "w": 890,
+                      "x": 52,
+                      "y": 52
+                    }
+                  ]
+                },
+                "medium": {
+                  "faces": [
+                    {
+                      "h": 127,
+                      "w": 127,
+                      "x": 442,
+                      "y": 233
+                    },
+                    {
+                      "h": 159,
+                      "w": 159,
+                      "x": 406,
+                      "y": 445
+                    },
+                    {
+                      "h": 300,
+                      "w": 300,
+                      "x": 260,
+                      "y": 541
+                    },
+                    {
+                      "h": 521,
+                      "w": 521,
+                      "x": 30,
+                      "y": 30
+                    }
+                  ]
+                },
+                "orig": {
+                  "faces": [
+                    {
+                      "h": 218,
+                      "w": 218,
+                      "x": 756,
+                      "y": 398
+                    },
+                    {
+                      "h": 272,
+                      "w": 272,
+                      "x": 694,
+                      "y": 760
+                    },
+                    {
+                      "h": 512,
+                      "w": 512,
+                      "x": 444,
+                      "y": 924
+                    },
+                    {
+                      "h": 890,
+                      "w": 890,
+                      "x": 52,
+                      "y": 52
+                    }
+                  ]
+                },
+                "small": {
+                  "faces": [
+                    {
+                      "h": 72,
+                      "w": 72,
+                      "x": 251,
+                      "y": 132
+                    },
+                    {
+                      "h": 90,
+                      "w": 90,
+                      "x": 230,
+                      "y": 252
+                    },
+                    {
+                      "h": 170,
+                      "w": 170,
+                      "x": 147,
+                      "y": 306
+                    },
+                    {
+                      "h": 295,
+                      "w": 295,
+                      "x": 17,
+                      "y": 17
+                    }
+                  ]
+                }
+              },
+              "idStr": "2131658227641425920",
+              "indices": [
+                29,
+                52
+              ],
+              "mediaKey": "3_2131658227641425920",
+              "mediaResults": {
+                "result": {
+                  "mediaKey": "3_2131658227641425920"
+                }
+              },
+              "mediaUrlHttps": "https://pbs.twimg.com/media/HZUr3TEbIAAWdXC.jpg",
+              "originalInfo": {
+                "focusRects": [
+                  {
+                    "h": 860,
+                    "w": 1536,
+                    "x": 0,
+                    "y": 1157
+                  },
+                  {
+                    "h": 1536,
+                    "w": 1536,
+                    "x": 0,
+                    "y": 512
+                  },
+                  {
+                    "h": 1751,
+                    "w": 1536,
+                    "x": 0,
+                    "y": 297
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1024,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1536,
+                    "x": 0,
+                    "y": 0
+                  }
+                ],
+                "height": 2048,
+                "width": 1536
+              },
+              "sizes": {
+                "large": {
+                  "h": 2048,
+                  "resize": "fit",
+                  "w": 1536
+                },
+                "medium": {
+                  "h": 1200,
+                  "resize": "fit",
+                  "w": 900
+                },
+                "small": {
+                  "h": 680,
+                  "resize": "fit",
+                  "w": 510
+                },
+                "thumb": {
+                  "h": 150,
+                  "resize": "crop",
+                  "w": 150
+                }
+              },
+              "type": "photo",
+              "url": "https://t.co/zSFtnYLP4k"
+            }
+          ]
+        },
+        "favoriteCount": 2,
+        "favorited": false,
+        "fullText": "これ飲んだら半年間失くしてたマイナンバーカード出てきた。 https://t.co/zSFtnYLP4k",
+        "idStr": "2131658232963928318",
+        "isQuoteStatus": false,
+        "lang": "ja",
+        "possiblySensitive": false,
+        "possiblySensitiveEditable": true,
+        "quoteCount": 1,
+        "replyCount": 0,
+        "retweetCount": 0,
+        "retweeted": false,
+        "userIdStr": "1966785609529483264"
+      },
+      "restId": "2131658232963928318",
+      "unmentionData": {},
+      "views": {
+        "count": "631",
+        "state": "EnabledWithCount"
+      }
+    }
+  },
+  "tweet": {
+    "typename": "Tweet",
+    "cashtagAttachments": [],
+    "core": {
+      "userResults": {
+        "result": {
+          "typename": "User",
+          "actionCounts": {
+            "favoritesCount": 651
+          },
+          "affiliatesHighlightedLabel": {},
+          "avatar": {
+            "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+          },
+          "banner": {
+            "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+          },
+          "core": {
+            "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+            "name": "教養人",
+            "screenName": "299792457_"
+          },
+          "followRequestSent": false,
+          "hasGraduatedAccess": true,
+          "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+          "isBlueVerified": false,
+          "location": {
+            "location": ""
+          },
+          "mediaPermissions": {
+            "canMediaTag": false
+          },
+          "notificationsSettings": {
+            "notificationsEnabled": false
+          },
+          "parodyCommentaryFanLabel": "None",
+          "pinnedItems": {
+            "tweetIdsStr": [
+              "2083383324878471254"
+            ]
+          },
+          "possiblySensitive": false,
+          "privacy": {
+            "_protected": false
+          },
+          "profileBio": {
+            "description": "フレネミー",
+            "entities": {
+              "description": {}
+            }
+          },
+          "profileDescriptionLanguage": "ja",
+          "profileImageShape": "Circle",
+          "profileMetadata": {
+            "profileInterstitialType": ""
+          },
+          "profileTranslation": {
+            "translatorType": "none"
+          },
+          "relationshipCounts": {
+            "followers": 45,
+            "following": 50
+          },
+          "relationshipPerspectives": {
+            "blockedBy": false,
+            "blocking": false,
+            "followedBy": false,
+            "following": false,
+            "liveFollowing": false,
+            "muting": false
+          },
+          "restId": "1966785609529483264",
+          "superFollowEligible": false,
+          "superFollowedBy": false,
+          "superFollowing": false,
+          "tweetCounts": {
+            "mediaTweets": 32,
+            "tweets": 213
+          },
+          "verification": {
+            "verified": false
+          },
+          "website": {
+            "url": ""
+          }
+        }
+      }
+    },
+    "editControl": {
+      "editTweetIds": [
+        "2131658232963928318"
+      ],
+      "editableUntilMsecs": "1797065501000",
+      "editsRemaining": "5",
+      "isEditEligible": true
+    },
+    "grokAnalysisButton": true,
+    "grokAnnotations": {},
+    "grokTranslatedPostWithAvailability": {
+      "isAvailable": false
+    },
+    "hasBirdwatchNotes": false,
+    "isTranslatable": true,
+    "legacy": {
+      "bookmarkCount": 0,
+      "bookmarked": false,
+      "conversationIdStr": "2131658232963928318",
+      "createdAt": "Sat Dec 12 07:51:41 +0000 2026",
+      "displayTextRange": [
+        0,
+        28
+      ],
+      "entities": {
+        "media": [
+          {
+            "allowDownloadStatus": {
+              "allowDownload": true
+            },
+            "displayUrl": "pic.x.com/zSFtnYLP4k",
+            "expandedUrl": "https://x.com/299792457_/status/2131658232963928318/photo/1",
+            "extMediaAvailability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 218,
+                    "w": 218,
+                    "x": 756,
+                    "y": 398
+                  },
+                  {
+                    "h": 272,
+                    "w": 272,
+                    "x": 694,
+                    "y": 760
+                  },
+                  {
+                    "h": 512,
+                    "w": 512,
+                    "x": 444,
+                    "y": 924
+                  },
+                  {
+                    "h": 890,
+                    "w": 890,
+                    "x": 52,
+                    "y": 52
+                  }
+                ]
+              },
+              "medium": {
+                "faces": [
+                  {
+                    "h": 127,
+                    "w": 127,
+                    "x": 442,
+                    "y": 233
+                  },
+                  {
+                    "h": 159,
+                    "w": 159,
+                    "x": 406,
+                    "y": 445
+                  },
+                  {
+                    "h": 300,
+                    "w": 300,
+                    "x": 260,
+                    "y": 541
+                  },
+                  {
+                    "h": 521,
+                    "w": 521,
+                    "x": 30,
+                    "y": 30
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 218,
+                    "w": 218,
+                    "x": 756,
+                    "y": 398
+                  },
+                  {
+                    "h": 272,
+                    "w": 272,
+                    "x": 694,
+                    "y": 760
+                  },
+                  {
+                    "h": 512,
+                    "w": 512,
+                    "x": 444,
+                    "y": 924
+                  },
+                  {
+                    "h": 890,
+                    "w": 890,
+                    "x": 52,
+                    "y": 52
+                  }
+                ]
+              },
+              "small": {
+                "faces": [
+                  {
+                    "h": 72,
+                    "w": 72,
+                    "x": 251,
+                    "y": 132
+                  },
+                  {
+                    "h": 90,
+                    "w": 90,
+                    "x": 230,
+                    "y": 252
+                  },
+                  {
+                    "h": 170,
+                    "w": 170,
+                    "x": 147,
+                    "y": 306
+                  },
+                  {
+                    "h": 295,
+                    "w": 295,
+                    "x": 17,
+                    "y": 17
+                  }
+                ]
+              }
+            },
+            "idStr": "2131658227641425920",
+            "indices": [
+              29,
+              52
+            ],
+            "mediaKey": "3_2131658227641425920",
+            "mediaResults": {
+              "result": {
+                "mediaKey": "3_2131658227641425920"
+              }
+            },
+            "mediaUrlHttps": "https://pbs.twimg.com/media/HZUr3TEbIAAWdXC.jpg",
+            "originalInfo": {
+              "focusRects": [
+                {
+                  "h": 860,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 1157
+                },
+                {
+                  "h": 1536,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 512
+                },
+                {
+                  "h": 1751,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 297
+                },
+                {
+                  "h": 2048,
+                  "w": 1024,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 2048,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 2048,
+              "width": 1536
+            },
+            "sizes": {
+              "large": {
+                "h": 2048,
+                "resize": "fit",
+                "w": 1536
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 900
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 510
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/zSFtnYLP4k"
+          }
+        ]
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "allowDownloadStatus": {
+              "allowDownload": true
+            },
+            "displayUrl": "pic.x.com/zSFtnYLP4k",
+            "expandedUrl": "https://x.com/299792457_/status/2131658232963928318/photo/1",
+            "extMediaAvailability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": [
+                  {
+                    "h": 218,
+                    "w": 218,
+                    "x": 756,
+                    "y": 398
+                  },
+                  {
+                    "h": 272,
+                    "w": 272,
+                    "x": 694,
+                    "y": 760
+                  },
+                  {
+                    "h": 512,
+                    "w": 512,
+                    "x": 444,
+                    "y": 924
+                  },
+                  {
+                    "h": 890,
+                    "w": 890,
+                    "x": 52,
+                    "y": 52
+                  }
+                ]
+              },
+              "medium": {
+                "faces": [
+                  {
+                    "h": 127,
+                    "w": 127,
+                    "x": 442,
+                    "y": 233
+                  },
+                  {
+                    "h": 159,
+                    "w": 159,
+                    "x": 406,
+                    "y": 445
+                  },
+                  {
+                    "h": 300,
+                    "w": 300,
+                    "x": 260,
+                    "y": 541
+                  },
+                  {
+                    "h": 521,
+                    "w": 521,
+                    "x": 30,
+                    "y": 30
+                  }
+                ]
+              },
+              "orig": {
+                "faces": [
+                  {
+                    "h": 218,
+                    "w": 218,
+                    "x": 756,
+                    "y": 398
+                  },
+                  {
+                    "h": 272,
+                    "w": 272,
+                    "x": 694,
+                    "y": 760
+                  },
+                  {
+                    "h": 512,
+                    "w": 512,
+                    "x": 444,
+                    "y": 924
+                  },
+                  {
+                    "h": 890,
+                    "w": 890,
+                    "x": 52,
+                    "y": 52
+                  }
+                ]
+              },
+              "small": {
+                "faces": [
+                  {
+                    "h": 72,
+                    "w": 72,
+                    "x": 251,
+                    "y": 132
+                  },
+                  {
+                    "h": 90,
+                    "w": 90,
+                    "x": 230,
+                    "y": 252
+                  },
+                  {
+                    "h": 170,
+                    "w": 170,
+                    "x": 147,
+                    "y": 306
+                  },
+                  {
+                    "h": 295,
+                    "w": 295,
+                    "x": 17,
+                    "y": 17
+                  }
+                ]
+              }
+            },
+            "idStr": "2131658227641425920",
+            "indices": [
+              29,
+              52
+            ],
+            "mediaKey": "3_2131658227641425920",
+            "mediaResults": {
+              "result": {
+                "mediaKey": "3_2131658227641425920"
+              }
+            },
+            "mediaUrlHttps": "https://pbs.twimg.com/media/HZUr3TEbIAAWdXC.jpg",
+            "originalInfo": {
+              "focusRects": [
+                {
+                  "h": 860,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 1157
+                },
+                {
+                  "h": 1536,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 512
+                },
+                {
+                  "h": 1751,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 297
+                },
+                {
+                  "h": 2048,
+                  "w": 1024,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 2048,
+                  "w": 1536,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 2048,
+              "width": 1536
+            },
+            "sizes": {
+              "large": {
+                "h": 2048,
+                "resize": "fit",
+                "w": 1536
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 900
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 510
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/zSFtnYLP4k"
+          }
+        ]
+      },
+      "favoriteCount": 2,
+      "favorited": false,
+      "fullText": "これ飲んだら半年間失くしてたマイナンバーカード出てきた。 https://t.co/zSFtnYLP4k",
+      "idStr": "2131658232963928318",
+      "isQuoteStatus": false,
+      "lang": "ja",
+      "possiblySensitive": false,
+      "possiblySensitiveEditable": true,
+      "quoteCount": 1,
+      "replyCount": 0,
+      "retweetCount": 0,
+      "retweeted": false,
+      "userIdStr": "1966785609529483264"
+    },
+    "restId": "2131658232963928318",
+    "unmentionData": {},
+    "views": {
+      "count": "631",
+      "state": "EnabledWithCount"
+    }
+  },
+  "user": {
+    "typename": "User",
+    "actionCounts": {
+      "favoritesCount": 651
+    },
+    "affiliatesHighlightedLabel": {},
+    "avatar": {
+      "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+    },
+    "banner": {
+      "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+    },
+    "core": {
+      "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+      "name": "教養人",
+      "screenName": "299792457_"
+    },
+    "followRequestSent": false,
+    "hasGraduatedAccess": true,
+    "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+    "isBlueVerified": false,
+    "location": {
+      "location": ""
+    },
+    "mediaPermissions": {
+      "canMediaTag": false
+    },
+    "notificationsSettings": {
+      "notificationsEnabled": false
+    },
+    "parodyCommentaryFanLabel": "None",
+    "pinnedItems": {
+      "tweetIdsStr": [
+        "2083383324878471254"
+      ]
+    },
+    "possiblySensitive": false,
+    "privacy": {
+      "_protected": false
+    },
+    "profileBio": {
+      "description": "フレネミー",
+      "entities": {
+        "description": {}
+      }
+    },
+    "profileDescriptionLanguage": "ja",
+    "profileImageShape": "Circle",
+    "profileMetadata": {
+      "profileInterstitialType": ""
+    },
+    "profileTranslation": {
+      "translatorType": "none"
+    },
+    "relationshipCounts": {
+      "followers": 45,
+      "following": 50
+    },
+    "relationshipPerspectives": {
+      "blockedBy": false,
+      "blocking": false,
+      "followedBy": false,
+      "following": false,
+      "liveFollowing": false,
+      "muting": false
+    },
+    "restId": "1966785609529483264",
+    "superFollowEligible": false,
+    "superFollowedBy": false,
+    "superFollowing": false,
+    "tweetCounts": {
+      "mediaTweets": 32,
+      "tweets": 213
+    },
+    "verification": {
+      "verified": false
+    },
+    "website": {
+      "url": ""
+    }
+  },
+  "replies": []
+}
