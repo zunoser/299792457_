@@ -1,0 +1,2284 @@
+{
+  "raw": {
+    "result": {
+      "typename": "Tweet",
+      "cashtagAttachments": [],
+      "core": {
+        "userResults": {
+          "result": {
+            "typename": "User",
+            "actionCounts": {
+              "favoritesCount": 669
+            },
+            "affiliatesHighlightedLabel": {},
+            "avatar": {
+              "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+            },
+            "banner": {
+              "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+            },
+            "core": {
+              "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+              "name": "教養人",
+              "screenName": "299792457_"
+            },
+            "followRequestSent": false,
+            "hasGraduatedAccess": true,
+            "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+            "isBlueVerified": false,
+            "location": {
+              "location": ""
+            },
+            "mediaPermissions": {
+              "canMediaTag": false
+            },
+            "notificationsSettings": {
+              "notificationsEnabled": false
+            },
+            "parodyCommentaryFanLabel": "None",
+            "pinnedItems": {
+              "tweetIdsStr": [
+                "2083383324878471254"
+              ]
+            },
+            "possiblySensitive": false,
+            "privacy": {
+              "_protected": false
+            },
+            "profileBio": {
+              "description": "フレネミー",
+              "entities": {
+                "description": {}
+              }
+            },
+            "profileDescriptionLanguage": "ja",
+            "profileImageShape": "Circle",
+            "profileMetadata": {
+              "profileInterstitialType": ""
+            },
+            "profileTranslation": {
+              "translatorType": "none"
+            },
+            "relationshipCounts": {
+              "followers": 44,
+              "following": 51
+            },
+            "relationshipPerspectives": {
+              "blockedBy": false,
+              "blocking": false,
+              "followedBy": false,
+              "following": false,
+              "liveFollowing": false,
+              "muting": false
+            },
+            "restId": "1966785609529483264",
+            "superFollowEligible": false,
+            "superFollowedBy": false,
+            "superFollowing": false,
+            "tweetCounts": {
+              "mediaTweets": 32,
+              "tweets": 216
+            },
+            "verification": {
+              "verified": false
+            },
+            "website": {
+              "url": ""
+            }
+          }
+        }
+      },
+      "editControl": {
+        "editTweetIds": [
+          "2132814672281968917"
+        ],
+        "editableUntilMsecs": "1797341218000",
+        "editsRemaining": "5",
+        "isEditEligible": true
+      },
+      "grokAnalysisButton": true,
+      "grokAnnotations": {
+        "isImageEditableByGrok": false
+      },
+      "grokTranslatedPostWithAvailability": {
+        "isAvailable": false
+      },
+      "hasBirdwatchNotes": false,
+      "isTranslatable": true,
+      "legacy": {
+        "bookmarkCount": 0,
+        "bookmarked": false,
+        "conversationIdStr": "2132814672281968917",
+        "createdAt": "Tue Dec 15 12:26:58 +0000 2026",
+        "displayTextRange": [
+          0,
+          41
+        ],
+        "entities": {},
+        "favoriteCount": 2,
+        "favorited": false,
+        "fullText": "ここで知らない女性と1時間乳首について議論したけど、結局乳首は見せてくれなかった。",
+        "idStr": "2132814672281968917",
+        "isQuoteStatus": true,
+        "lang": "ja",
+        "quoteCount": 0,
+        "quotedStatusIdStr": "2132757592992797064",
+        "quotedStatusPermalink": {
+          "display": "x.com/penguin_expo/s…",
+          "expanded": "https://twitter.com/penguin_expo/status/2132757592992797064",
+          "url": "https://t.co/3n8bE8KsdK"
+        },
+        "replyCount": 0,
+        "retweetCount": 0,
+        "retweeted": false,
+        "userIdStr": "1966785609529483264"
+      },
+      "quotedStatusResult": {
+        "result": {
+          "typename": "Tweet",
+          "card": {
+            "legacy": {
+              "bindingValues": [
+                {
+                  "key": "description",
+                  "value": {
+                    "stringValue": "知らない誰かと、ちょっと話そう。登録なしの日本語1対1ランダムチャット。",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "domain",
+                  "value": {
+                    "stringValue": "darekato.pengu.info",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "vanity_url",
+                  "value": {
+                    "scribeKey": "vanity_url",
+                    "stringValue": "darekato.pengu.info",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "title",
+                  "value": {
+                    "stringValue": "だれかとチャット",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "card_url",
+                  "value": {
+                    "scribeKey": "card_url",
+                    "stringValue": "https://t.co/oKAikVSDwL",
+                    "type": "STRING"
+                  }
+                }
+              ],
+              "cardPlatform": {
+                "platform": {
+                  "audience": {
+                    "name": "production"
+                  },
+                  "device": {
+                    "name": "Swift",
+                    "version": "12"
+                  }
+                }
+              },
+              "name": "summary_large_image",
+              "url": "https://t.co/oKAikVSDwL",
+              "userRefsResults": []
+            },
+            "restId": "https://t.co/oKAikVSDwL"
+          },
+          "core": {
+            "userResults": {
+              "result": {
+                "typename": "User",
+                "actionCounts": {
+                  "favoritesCount": 4144
+                },
+                "affiliatesHighlightedLabel": {},
+                "avatar": {
+                  "imageUrl": "https://pbs.twimg.com/profile_images/1927058675505520640/KACorS_7_normal.jpg"
+                },
+                "banner": {
+                  "imageUrl": "https://pbs.twimg.com/profile_banners/1927056941534019584/1754806469"
+                },
+                "core": {
+                  "createdAt": "Mon May 26 17:39:19 +0000 2025",
+                  "name": "ペンギン@expo2027",
+                  "screenName": "penguin_expo"
+                },
+                "followRequestSent": false,
+                "hasGraduatedAccess": true,
+                "id": "VXNlcjoxOTI3MDU2OTQxNTM0MDE5NTg0",
+                "isBlueVerified": true,
+                "location": {
+                  "location": ""
+                },
+                "mediaPermissions": {
+                  "canMediaTag": false
+                },
+                "notificationsSettings": {
+                  "notificationsEnabled": false
+                },
+                "parodyCommentaryFanLabel": "None",
+                "pinnedItems": {
+                  "tweetIdsStr": [
+                    "2132757592992797064"
+                  ]
+                },
+                "possiblySensitive": false,
+                "privacy": {
+                  "_protected": false
+                },
+                "profileBio": {
+                  "description": "18y/o | llms | alt: @null2nexus\n$DRKT",
+                  "entities": {
+                    "description": {},
+                    "url": {
+                      "urls": [
+                        {
+                          "displayUrl": "pengu.info",
+                          "expandedUrl": "https://pengu.info/",
+                          "indices": [
+                            0,
+                            23
+                          ],
+                          "url": "https://t.co/uVUfIbpSkw"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "profileImageShape": "Circle",
+                "profileMetadata": {
+                  "profileInterstitialType": ""
+                },
+                "profileTranslation": {
+                  "translatorType": "none"
+                },
+                "relationshipCounts": {
+                  "followers": 24117,
+                  "following": 211
+                },
+                "relationshipPerspectives": {
+                  "blockedBy": false,
+                  "blocking": false,
+                  "followedBy": false,
+                  "following": false,
+                  "liveFollowing": false,
+                  "muting": false
+                },
+                "restId": "1927056941534019584",
+                "superFollowEligible": false,
+                "superFollowedBy": false,
+                "superFollowing": false,
+                "tweetCounts": {
+                  "mediaTweets": 137,
+                  "tweets": 1318
+                },
+                "verification": {
+                  "verified": false
+                },
+                "website": {
+                  "url": "https://t.co/uVUfIbpSkw"
+                }
+              }
+            }
+          },
+          "editControl": {
+            "editTweetIds": [
+              "2132757592992797064"
+            ],
+            "editableUntilMsecs": "1797327609000",
+            "editsRemaining": "5",
+            "isEditEligible": false
+          },
+          "grokAnalysisButton": true,
+          "grokTranslatedPostWithAvailability": {
+            "isAvailable": false
+          },
+          "hasBirdwatchNotes": false,
+          "isTranslatable": true,
+          "legacy": {
+            "bookmarkCount": 11571,
+            "bookmarked": false,
+            "conversationIdStr": "2132757592992797064",
+            "createdAt": "Tue Dec 15 08:40:09 +0000 2026",
+            "displayTextRange": [
+              0,
+              148
+            ],
+            "entities": {
+              "urls": [
+                {
+                  "displayUrl": "darekato.pengu.info",
+                  "expandedUrl": "https://darekato.pengu.info",
+                  "indices": [
+                    125,
+                    148
+                  ],
+                  "url": "https://t.co/oKAikVSDwL"
+                }
+              ]
+            },
+            "favoriteCount": 9878,
+            "favorited": false,
+            "fullText": "「だれかとチャット」を大幅リニューアルしました！🎉\n\n今回は見た目も中身もしっかり強化して、\n\n・接続が切れにくく安定化\n・スパム対策の強化\n・UIの改善でより使いやすく\n\nを行いました。\nこれまで以上に快適に話せるので、ぜひ覗いてみてください👇 \nhttps://t.co/oKAikVSDwL",
+            "idStr": "2132757592992797064",
+            "isQuoteStatus": true,
+            "lang": "ja",
+            "possiblySensitive": false,
+            "possiblySensitiveEditable": true,
+            "quoteCount": 302,
+            "quotedStatusIdStr": "2130776860560867427",
+            "quotedStatusPermalink": {
+              "display": "x.com/penguin_expo/s…",
+              "expanded": "https://twitter.com/penguin_expo/status/2130776860560867427",
+              "url": "https://t.co/c69xlXDtG2"
+            },
+            "replyCount": 88,
+            "retweetCount": 771,
+            "retweeted": false,
+            "userIdStr": "1927056941534019584"
+          },
+          "nestedQuotedTweetResults": {
+            "result": {
+              "typename": "Tweet",
+              "card": {
+                "legacy": {
+                  "bindingValues": [
+                    {
+                      "key": "description",
+                      "value": {
+                        "stringValue": "知らない誰かと、ちょっと話そう。登録なしの日本語1対1ランダムチャット。",
+                        "type": "STRING"
+                      }
+                    },
+                    {
+                      "key": "domain",
+                      "value": {
+                        "stringValue": "darekato.pengu.info",
+                        "type": "STRING"
+                      }
+                    },
+                    {
+                      "key": "vanity_url",
+                      "value": {
+                        "scribeKey": "vanity_url",
+                        "stringValue": "darekato.pengu.info",
+                        "type": "STRING"
+                      }
+                    },
+                    {
+                      "key": "title",
+                      "value": {
+                        "stringValue": "だれかとチャット",
+                        "type": "STRING"
+                      }
+                    },
+                    {
+                      "key": "card_url",
+                      "value": {
+                        "scribeKey": "card_url",
+                        "stringValue": "https://t.co/Ognp3fNKNT",
+                        "type": "STRING"
+                      }
+                    }
+                  ],
+                  "cardPlatform": {
+                    "platform": {
+                      "audience": {
+                        "name": "production"
+                      },
+                      "device": {
+                        "name": "Swift",
+                        "version": "12"
+                      }
+                    }
+                  },
+                  "name": "summary_large_image",
+                  "url": "https://t.co/Ognp3fNKNT",
+                  "userRefsResults": []
+                },
+                "restId": "https://t.co/Ognp3fNKNT"
+              },
+              "core": {
+                "userResults": {
+                  "result": {
+                    "typename": "User",
+                    "actionCounts": {
+                      "favoritesCount": 4144
+                    },
+                    "affiliatesHighlightedLabel": {},
+                    "avatar": {
+                      "imageUrl": "https://pbs.twimg.com/profile_images/1927058675505520640/KACorS_7_normal.jpg"
+                    },
+                    "banner": {
+                      "imageUrl": "https://pbs.twimg.com/profile_banners/1927056941534019584/1754806469"
+                    },
+                    "core": {
+                      "createdAt": "Mon May 26 17:39:19 +0000 2025",
+                      "name": "ペンギン@expo2027",
+                      "screenName": "penguin_expo"
+                    },
+                    "followRequestSent": false,
+                    "hasGraduatedAccess": true,
+                    "id": "VXNlcjoxOTI3MDU2OTQxNTM0MDE5NTg0",
+                    "isBlueVerified": true,
+                    "location": {
+                      "location": ""
+                    },
+                    "mediaPermissions": {
+                      "canMediaTag": false
+                    },
+                    "notificationsSettings": {
+                      "notificationsEnabled": false
+                    },
+                    "parodyCommentaryFanLabel": "None",
+                    "pinnedItems": {
+                      "tweetIdsStr": [
+                        "2132757592992797064"
+                      ]
+                    },
+                    "possiblySensitive": false,
+                    "privacy": {
+                      "_protected": false
+                    },
+                    "profileBio": {
+                      "description": "18y/o | llms | alt: @null2nexus\n$DRKT",
+                      "entities": {
+                        "description": {},
+                        "url": {
+                          "urls": [
+                            {
+                              "displayUrl": "pengu.info",
+                              "expandedUrl": "https://pengu.info/",
+                              "indices": [
+                                0,
+                                23
+                              ],
+                              "url": "https://t.co/uVUfIbpSkw"
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    "profileImageShape": "Circle",
+                    "profileMetadata": {
+                      "profileInterstitialType": ""
+                    },
+                    "profileTranslation": {
+                      "translatorType": "none"
+                    },
+                    "relationshipCounts": {
+                      "followers": 24117,
+                      "following": 211
+                    },
+                    "relationshipPerspectives": {
+                      "blockedBy": false,
+                      "blocking": false,
+                      "followedBy": false,
+                      "following": false,
+                      "liveFollowing": false,
+                      "muting": false
+                    },
+                    "restId": "1927056941534019584",
+                    "superFollowEligible": false,
+                    "superFollowedBy": false,
+                    "superFollowing": false,
+                    "tweetCounts": {
+                      "mediaTweets": 137,
+                      "tweets": 1318
+                    },
+                    "verification": {
+                      "verified": false
+                    },
+                    "website": {
+                      "url": "https://t.co/uVUfIbpSkw"
+                    }
+                  }
+                }
+              },
+              "editControl": {
+                "editTweetIds": [
+                  "2130776860560867427"
+                ],
+                "editableUntilMsecs": "1796855366000",
+                "editsRemaining": "5",
+                "isEditEligible": false
+              },
+              "grokAnalysisButton": true,
+              "grokTranslatedPostWithAvailability": {
+                "isAvailable": false
+              },
+              "hasBirdwatchNotes": true,
+              "isTranslatable": true,
+              "legacy": {
+                "bookmarkCount": 217658,
+                "bookmarked": false,
+                "conversationIdStr": "2130776860560867427",
+                "createdAt": "Wed Dec 09 21:29:26 +0000 2026",
+                "displayTextRange": [
+                  0,
+                  124
+                ],
+                "entities": {
+                  "urls": [
+                    {
+                      "displayUrl": "darekato.pengu.info",
+                      "expandedUrl": "https://darekato.pengu.info/",
+                      "indices": [
+                        101,
+                        124
+                      ],
+                      "url": "https://t.co/Ognp3fNKNT"
+                    }
+                  ]
+                },
+                "favoriteCount": 157285,
+                "favorited": false,
+                "fullText": "今話題のランダムに選ばれた1人の見知らぬ人とチャットできるサイトの日本語版作ってみました！\n日本人としかマッチングしないので日本人と会話したい方はどうぞ\n鯖落ちしてたので代わりのサイト作りました．\n↓\nhttps://t.co/Ognp3fNKNT",
+                "idStr": "2130776860560867427",
+                "isQuoteStatus": true,
+                "lang": "ja",
+                "possiblySensitive": false,
+                "possiblySensitiveEditable": true,
+                "quoteCount": 27102,
+                "quotedStatusIdStr": "2130719824246657214",
+                "quotedStatusPermalink": {
+                  "display": "x.com/nanashistudy26…",
+                  "expanded": "https://twitter.com/nanashistudy26/status/2130719824246657214",
+                  "url": "https://t.co/qPLDUDsRVZ"
+                },
+                "replyCount": 2348,
+                "retweetCount": 16008,
+                "retweeted": false,
+                "userIdStr": "1927056941534019584"
+              },
+              "quotedRefResult": {
+                "result": {
+                  "typename": "Tweet",
+                  "restId": "2130719824246657214"
+                }
+              },
+              "restId": "2130776860560867427",
+              "unmentionData": {},
+              "views": {
+                "count": "110679603",
+                "state": "EnabledWithCount"
+              }
+            }
+          },
+          "quotedRefResult": {
+            "result": {
+              "typename": "Tweet",
+              "restId": "2130776860560867427"
+            }
+          },
+          "restId": "2132757592992797064",
+          "unmentionData": {},
+          "views": {
+            "count": "2320077",
+            "state": "EnabledWithCount"
+          }
+        }
+      },
+      "restId": "2132814672281968917",
+      "unmentionData": {},
+      "views": {
+        "count": "749",
+        "state": "EnabledWithCount"
+      }
+    }
+  },
+  "tweet": {
+    "typename": "Tweet",
+    "cashtagAttachments": [],
+    "core": {
+      "userResults": {
+        "result": {
+          "typename": "User",
+          "actionCounts": {
+            "favoritesCount": 669
+          },
+          "affiliatesHighlightedLabel": {},
+          "avatar": {
+            "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+          },
+          "banner": {
+            "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+          },
+          "core": {
+            "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+            "name": "教養人",
+            "screenName": "299792457_"
+          },
+          "followRequestSent": false,
+          "hasGraduatedAccess": true,
+          "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+          "isBlueVerified": false,
+          "location": {
+            "location": ""
+          },
+          "mediaPermissions": {
+            "canMediaTag": false
+          },
+          "notificationsSettings": {
+            "notificationsEnabled": false
+          },
+          "parodyCommentaryFanLabel": "None",
+          "pinnedItems": {
+            "tweetIdsStr": [
+              "2083383324878471254"
+            ]
+          },
+          "possiblySensitive": false,
+          "privacy": {
+            "_protected": false
+          },
+          "profileBio": {
+            "description": "フレネミー",
+            "entities": {
+              "description": {}
+            }
+          },
+          "profileDescriptionLanguage": "ja",
+          "profileImageShape": "Circle",
+          "profileMetadata": {
+            "profileInterstitialType": ""
+          },
+          "profileTranslation": {
+            "translatorType": "none"
+          },
+          "relationshipCounts": {
+            "followers": 44,
+            "following": 51
+          },
+          "relationshipPerspectives": {
+            "blockedBy": false,
+            "blocking": false,
+            "followedBy": false,
+            "following": false,
+            "liveFollowing": false,
+            "muting": false
+          },
+          "restId": "1966785609529483264",
+          "superFollowEligible": false,
+          "superFollowedBy": false,
+          "superFollowing": false,
+          "tweetCounts": {
+            "mediaTweets": 32,
+            "tweets": 216
+          },
+          "verification": {
+            "verified": false
+          },
+          "website": {
+            "url": ""
+          }
+        }
+      }
+    },
+    "editControl": {
+      "editTweetIds": [
+        "2132814672281968917"
+      ],
+      "editableUntilMsecs": "1797341218000",
+      "editsRemaining": "5",
+      "isEditEligible": true
+    },
+    "grokAnalysisButton": true,
+    "grokAnnotations": {
+      "isImageEditableByGrok": false
+    },
+    "grokTranslatedPostWithAvailability": {
+      "isAvailable": false
+    },
+    "hasBirdwatchNotes": false,
+    "isTranslatable": true,
+    "legacy": {
+      "bookmarkCount": 0,
+      "bookmarked": false,
+      "conversationIdStr": "2132814672281968917",
+      "createdAt": "Tue Dec 15 12:26:58 +0000 2026",
+      "displayTextRange": [
+        0,
+        41
+      ],
+      "entities": {},
+      "favoriteCount": 2,
+      "favorited": false,
+      "fullText": "ここで知らない女性と1時間乳首について議論したけど、結局乳首は見せてくれなかった。",
+      "idStr": "2132814672281968917",
+      "isQuoteStatus": true,
+      "lang": "ja",
+      "quoteCount": 0,
+      "quotedStatusIdStr": "2132757592992797064",
+      "quotedStatusPermalink": {
+        "display": "x.com/penguin_expo/s…",
+        "expanded": "https://twitter.com/penguin_expo/status/2132757592992797064",
+        "url": "https://t.co/3n8bE8KsdK"
+      },
+      "replyCount": 0,
+      "retweetCount": 0,
+      "retweeted": false,
+      "userIdStr": "1966785609529483264"
+    },
+    "quotedStatusResult": {
+      "result": {
+        "typename": "Tweet",
+        "card": {
+          "legacy": {
+            "bindingValues": [
+              {
+                "key": "description",
+                "value": {
+                  "stringValue": "知らない誰かと、ちょっと話そう。登録なしの日本語1対1ランダムチャット。",
+                  "type": "STRING"
+                }
+              },
+              {
+                "key": "domain",
+                "value": {
+                  "stringValue": "darekato.pengu.info",
+                  "type": "STRING"
+                }
+              },
+              {
+                "key": "vanity_url",
+                "value": {
+                  "scribeKey": "vanity_url",
+                  "stringValue": "darekato.pengu.info",
+                  "type": "STRING"
+                }
+              },
+              {
+                "key": "title",
+                "value": {
+                  "stringValue": "だれかとチャット",
+                  "type": "STRING"
+                }
+              },
+              {
+                "key": "card_url",
+                "value": {
+                  "scribeKey": "card_url",
+                  "stringValue": "https://t.co/oKAikVSDwL",
+                  "type": "STRING"
+                }
+              }
+            ],
+            "cardPlatform": {
+              "platform": {
+                "audience": {
+                  "name": "production"
+                },
+                "device": {
+                  "name": "Swift",
+                  "version": "12"
+                }
+              }
+            },
+            "name": "summary_large_image",
+            "url": "https://t.co/oKAikVSDwL",
+            "userRefsResults": []
+          },
+          "restId": "https://t.co/oKAikVSDwL"
+        },
+        "core": {
+          "userResults": {
+            "result": {
+              "typename": "User",
+              "actionCounts": {
+                "favoritesCount": 4144
+              },
+              "affiliatesHighlightedLabel": {},
+              "avatar": {
+                "imageUrl": "https://pbs.twimg.com/profile_images/1927058675505520640/KACorS_7_normal.jpg"
+              },
+              "banner": {
+                "imageUrl": "https://pbs.twimg.com/profile_banners/1927056941534019584/1754806469"
+              },
+              "core": {
+                "createdAt": "Mon May 26 17:39:19 +0000 2025",
+                "name": "ペンギン@expo2027",
+                "screenName": "penguin_expo"
+              },
+              "followRequestSent": false,
+              "hasGraduatedAccess": true,
+              "id": "VXNlcjoxOTI3MDU2OTQxNTM0MDE5NTg0",
+              "isBlueVerified": true,
+              "location": {
+                "location": ""
+              },
+              "mediaPermissions": {
+                "canMediaTag": false
+              },
+              "notificationsSettings": {
+                "notificationsEnabled": false
+              },
+              "parodyCommentaryFanLabel": "None",
+              "pinnedItems": {
+                "tweetIdsStr": [
+                  "2132757592992797064"
+                ]
+              },
+              "possiblySensitive": false,
+              "privacy": {
+                "_protected": false
+              },
+              "profileBio": {
+                "description": "18y/o | llms | alt: @null2nexus\n$DRKT",
+                "entities": {
+                  "description": {},
+                  "url": {
+                    "urls": [
+                      {
+                        "displayUrl": "pengu.info",
+                        "expandedUrl": "https://pengu.info/",
+                        "indices": [
+                          0,
+                          23
+                        ],
+                        "url": "https://t.co/uVUfIbpSkw"
+                      }
+                    ]
+                  }
+                }
+              },
+              "profileImageShape": "Circle",
+              "profileMetadata": {
+                "profileInterstitialType": ""
+              },
+              "profileTranslation": {
+                "translatorType": "none"
+              },
+              "relationshipCounts": {
+                "followers": 24117,
+                "following": 211
+              },
+              "relationshipPerspectives": {
+                "blockedBy": false,
+                "blocking": false,
+                "followedBy": false,
+                "following": false,
+                "liveFollowing": false,
+                "muting": false
+              },
+              "restId": "1927056941534019584",
+              "superFollowEligible": false,
+              "superFollowedBy": false,
+              "superFollowing": false,
+              "tweetCounts": {
+                "mediaTweets": 137,
+                "tweets": 1318
+              },
+              "verification": {
+                "verified": false
+              },
+              "website": {
+                "url": "https://t.co/uVUfIbpSkw"
+              }
+            }
+          }
+        },
+        "editControl": {
+          "editTweetIds": [
+            "2132757592992797064"
+          ],
+          "editableUntilMsecs": "1797327609000",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        },
+        "grokAnalysisButton": true,
+        "grokTranslatedPostWithAvailability": {
+          "isAvailable": false
+        },
+        "hasBirdwatchNotes": false,
+        "isTranslatable": true,
+        "legacy": {
+          "bookmarkCount": 11571,
+          "bookmarked": false,
+          "conversationIdStr": "2132757592992797064",
+          "createdAt": "Tue Dec 15 08:40:09 +0000 2026",
+          "displayTextRange": [
+            0,
+            148
+          ],
+          "entities": {
+            "urls": [
+              {
+                "displayUrl": "darekato.pengu.info",
+                "expandedUrl": "https://darekato.pengu.info",
+                "indices": [
+                  125,
+                  148
+                ],
+                "url": "https://t.co/oKAikVSDwL"
+              }
+            ]
+          },
+          "favoriteCount": 9878,
+          "favorited": false,
+          "fullText": "「だれかとチャット」を大幅リニューアルしました！🎉\n\n今回は見た目も中身もしっかり強化して、\n\n・接続が切れにくく安定化\n・スパム対策の強化\n・UIの改善でより使いやすく\n\nを行いました。\nこれまで以上に快適に話せるので、ぜひ覗いてみてください👇 \nhttps://t.co/oKAikVSDwL",
+          "idStr": "2132757592992797064",
+          "isQuoteStatus": true,
+          "lang": "ja",
+          "possiblySensitive": false,
+          "possiblySensitiveEditable": true,
+          "quoteCount": 302,
+          "quotedStatusIdStr": "2130776860560867427",
+          "quotedStatusPermalink": {
+            "display": "x.com/penguin_expo/s…",
+            "expanded": "https://twitter.com/penguin_expo/status/2130776860560867427",
+            "url": "https://t.co/c69xlXDtG2"
+          },
+          "replyCount": 88,
+          "retweetCount": 771,
+          "retweeted": false,
+          "userIdStr": "1927056941534019584"
+        },
+        "nestedQuotedTweetResults": {
+          "result": {
+            "typename": "Tweet",
+            "card": {
+              "legacy": {
+                "bindingValues": [
+                  {
+                    "key": "description",
+                    "value": {
+                      "stringValue": "知らない誰かと、ちょっと話そう。登録なしの日本語1対1ランダムチャット。",
+                      "type": "STRING"
+                    }
+                  },
+                  {
+                    "key": "domain",
+                    "value": {
+                      "stringValue": "darekato.pengu.info",
+                      "type": "STRING"
+                    }
+                  },
+                  {
+                    "key": "vanity_url",
+                    "value": {
+                      "scribeKey": "vanity_url",
+                      "stringValue": "darekato.pengu.info",
+                      "type": "STRING"
+                    }
+                  },
+                  {
+                    "key": "title",
+                    "value": {
+                      "stringValue": "だれかとチャット",
+                      "type": "STRING"
+                    }
+                  },
+                  {
+                    "key": "card_url",
+                    "value": {
+                      "scribeKey": "card_url",
+                      "stringValue": "https://t.co/Ognp3fNKNT",
+                      "type": "STRING"
+                    }
+                  }
+                ],
+                "cardPlatform": {
+                  "platform": {
+                    "audience": {
+                      "name": "production"
+                    },
+                    "device": {
+                      "name": "Swift",
+                      "version": "12"
+                    }
+                  }
+                },
+                "name": "summary_large_image",
+                "url": "https://t.co/Ognp3fNKNT",
+                "userRefsResults": []
+              },
+              "restId": "https://t.co/Ognp3fNKNT"
+            },
+            "core": {
+              "userResults": {
+                "result": {
+                  "typename": "User",
+                  "actionCounts": {
+                    "favoritesCount": 4144
+                  },
+                  "affiliatesHighlightedLabel": {},
+                  "avatar": {
+                    "imageUrl": "https://pbs.twimg.com/profile_images/1927058675505520640/KACorS_7_normal.jpg"
+                  },
+                  "banner": {
+                    "imageUrl": "https://pbs.twimg.com/profile_banners/1927056941534019584/1754806469"
+                  },
+                  "core": {
+                    "createdAt": "Mon May 26 17:39:19 +0000 2025",
+                    "name": "ペンギン@expo2027",
+                    "screenName": "penguin_expo"
+                  },
+                  "followRequestSent": false,
+                  "hasGraduatedAccess": true,
+                  "id": "VXNlcjoxOTI3MDU2OTQxNTM0MDE5NTg0",
+                  "isBlueVerified": true,
+                  "location": {
+                    "location": ""
+                  },
+                  "mediaPermissions": {
+                    "canMediaTag": false
+                  },
+                  "notificationsSettings": {
+                    "notificationsEnabled": false
+                  },
+                  "parodyCommentaryFanLabel": "None",
+                  "pinnedItems": {
+                    "tweetIdsStr": [
+                      "2132757592992797064"
+                    ]
+                  },
+                  "possiblySensitive": false,
+                  "privacy": {
+                    "_protected": false
+                  },
+                  "profileBio": {
+                    "description": "18y/o | llms | alt: @null2nexus\n$DRKT",
+                    "entities": {
+                      "description": {},
+                      "url": {
+                        "urls": [
+                          {
+                            "displayUrl": "pengu.info",
+                            "expandedUrl": "https://pengu.info/",
+                            "indices": [
+                              0,
+                              23
+                            ],
+                            "url": "https://t.co/uVUfIbpSkw"
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "profileImageShape": "Circle",
+                  "profileMetadata": {
+                    "profileInterstitialType": ""
+                  },
+                  "profileTranslation": {
+                    "translatorType": "none"
+                  },
+                  "relationshipCounts": {
+                    "followers": 24117,
+                    "following": 211
+                  },
+                  "relationshipPerspectives": {
+                    "blockedBy": false,
+                    "blocking": false,
+                    "followedBy": false,
+                    "following": false,
+                    "liveFollowing": false,
+                    "muting": false
+                  },
+                  "restId": "1927056941534019584",
+                  "superFollowEligible": false,
+                  "superFollowedBy": false,
+                  "superFollowing": false,
+                  "tweetCounts": {
+                    "mediaTweets": 137,
+                    "tweets": 1318
+                  },
+                  "verification": {
+                    "verified": false
+                  },
+                  "website": {
+                    "url": "https://t.co/uVUfIbpSkw"
+                  }
+                }
+              }
+            },
+            "editControl": {
+              "editTweetIds": [
+                "2130776860560867427"
+              ],
+              "editableUntilMsecs": "1796855366000",
+              "editsRemaining": "5",
+              "isEditEligible": false
+            },
+            "grokAnalysisButton": true,
+            "grokTranslatedPostWithAvailability": {
+              "isAvailable": false
+            },
+            "hasBirdwatchNotes": true,
+            "isTranslatable": true,
+            "legacy": {
+              "bookmarkCount": 217658,
+              "bookmarked": false,
+              "conversationIdStr": "2130776860560867427",
+              "createdAt": "Wed Dec 09 21:29:26 +0000 2026",
+              "displayTextRange": [
+                0,
+                124
+              ],
+              "entities": {
+                "urls": [
+                  {
+                    "displayUrl": "darekato.pengu.info",
+                    "expandedUrl": "https://darekato.pengu.info/",
+                    "indices": [
+                      101,
+                      124
+                    ],
+                    "url": "https://t.co/Ognp3fNKNT"
+                  }
+                ]
+              },
+              "favoriteCount": 157285,
+              "favorited": false,
+              "fullText": "今話題のランダムに選ばれた1人の見知らぬ人とチャットできるサイトの日本語版作ってみました！\n日本人としかマッチングしないので日本人と会話したい方はどうぞ\n鯖落ちしてたので代わりのサイト作りました．\n↓\nhttps://t.co/Ognp3fNKNT",
+              "idStr": "2130776860560867427",
+              "isQuoteStatus": true,
+              "lang": "ja",
+              "possiblySensitive": false,
+              "possiblySensitiveEditable": true,
+              "quoteCount": 27102,
+              "quotedStatusIdStr": "2130719824246657214",
+              "quotedStatusPermalink": {
+                "display": "x.com/nanashistudy26…",
+                "expanded": "https://twitter.com/nanashistudy26/status/2130719824246657214",
+                "url": "https://t.co/qPLDUDsRVZ"
+              },
+              "replyCount": 2348,
+              "retweetCount": 16008,
+              "retweeted": false,
+              "userIdStr": "1927056941534019584"
+            },
+            "quotedRefResult": {
+              "result": {
+                "typename": "Tweet",
+                "restId": "2130719824246657214"
+              }
+            },
+            "restId": "2130776860560867427",
+            "unmentionData": {},
+            "views": {
+              "count": "110679603",
+              "state": "EnabledWithCount"
+            }
+          }
+        },
+        "quotedRefResult": {
+          "result": {
+            "typename": "Tweet",
+            "restId": "2130776860560867427"
+          }
+        },
+        "restId": "2132757592992797064",
+        "unmentionData": {},
+        "views": {
+          "count": "2320077",
+          "state": "EnabledWithCount"
+        }
+      }
+    },
+    "restId": "2132814672281968917",
+    "unmentionData": {},
+    "views": {
+      "count": "749",
+      "state": "EnabledWithCount"
+    }
+  },
+  "user": {
+    "typename": "User",
+    "actionCounts": {
+      "favoritesCount": 669
+    },
+    "affiliatesHighlightedLabel": {},
+    "avatar": {
+      "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+    },
+    "banner": {
+      "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+    },
+    "core": {
+      "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+      "name": "教養人",
+      "screenName": "299792457_"
+    },
+    "followRequestSent": false,
+    "hasGraduatedAccess": true,
+    "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+    "isBlueVerified": false,
+    "location": {
+      "location": ""
+    },
+    "mediaPermissions": {
+      "canMediaTag": false
+    },
+    "notificationsSettings": {
+      "notificationsEnabled": false
+    },
+    "parodyCommentaryFanLabel": "None",
+    "pinnedItems": {
+      "tweetIdsStr": [
+        "2083383324878471254"
+      ]
+    },
+    "possiblySensitive": false,
+    "privacy": {
+      "_protected": false
+    },
+    "profileBio": {
+      "description": "フレネミー",
+      "entities": {
+        "description": {}
+      }
+    },
+    "profileDescriptionLanguage": "ja",
+    "profileImageShape": "Circle",
+    "profileMetadata": {
+      "profileInterstitialType": ""
+    },
+    "profileTranslation": {
+      "translatorType": "none"
+    },
+    "relationshipCounts": {
+      "followers": 44,
+      "following": 51
+    },
+    "relationshipPerspectives": {
+      "blockedBy": false,
+      "blocking": false,
+      "followedBy": false,
+      "following": false,
+      "liveFollowing": false,
+      "muting": false
+    },
+    "restId": "1966785609529483264",
+    "superFollowEligible": false,
+    "superFollowedBy": false,
+    "superFollowing": false,
+    "tweetCounts": {
+      "mediaTweets": 32,
+      "tweets": 216
+    },
+    "verification": {
+      "verified": false
+    },
+    "website": {
+      "url": ""
+    }
+  },
+  "replies": [],
+  "quoted": {
+    "raw": {
+      "result": {
+        "typename": "Tweet",
+        "card": {
+          "legacy": {
+            "bindingValues": [
+              {
+                "key": "description",
+                "value": {
+                  "stringValue": "知らない誰かと、ちょっと話そう。登録なしの日本語1対1ランダムチャット。",
+                  "type": "STRING"
+                }
+              },
+              {
+                "key": "domain",
+                "value": {
+                  "stringValue": "darekato.pengu.info",
+                  "type": "STRING"
+                }
+              },
+              {
+                "key": "vanity_url",
+                "value": {
+                  "scribeKey": "vanity_url",
+                  "stringValue": "darekato.pengu.info",
+                  "type": "STRING"
+                }
+              },
+              {
+                "key": "title",
+                "value": {
+                  "stringValue": "だれかとチャット",
+                  "type": "STRING"
+                }
+              },
+              {
+                "key": "card_url",
+                "value": {
+                  "scribeKey": "card_url",
+                  "stringValue": "https://t.co/oKAikVSDwL",
+                  "type": "STRING"
+                }
+              }
+            ],
+            "cardPlatform": {
+              "platform": {
+                "audience": {
+                  "name": "production"
+                },
+                "device": {
+                  "name": "Swift",
+                  "version": "12"
+                }
+              }
+            },
+            "name": "summary_large_image",
+            "url": "https://t.co/oKAikVSDwL",
+            "userRefsResults": []
+          },
+          "restId": "https://t.co/oKAikVSDwL"
+        },
+        "core": {
+          "userResults": {
+            "result": {
+              "typename": "User",
+              "actionCounts": {
+                "favoritesCount": 4144
+              },
+              "affiliatesHighlightedLabel": {},
+              "avatar": {
+                "imageUrl": "https://pbs.twimg.com/profile_images/1927058675505520640/KACorS_7_normal.jpg"
+              },
+              "banner": {
+                "imageUrl": "https://pbs.twimg.com/profile_banners/1927056941534019584/1754806469"
+              },
+              "core": {
+                "createdAt": "Mon May 26 17:39:19 +0000 2025",
+                "name": "ペンギン@expo2027",
+                "screenName": "penguin_expo"
+              },
+              "followRequestSent": false,
+              "hasGraduatedAccess": true,
+              "id": "VXNlcjoxOTI3MDU2OTQxNTM0MDE5NTg0",
+              "isBlueVerified": true,
+              "location": {
+                "location": ""
+              },
+              "mediaPermissions": {
+                "canMediaTag": false
+              },
+              "notificationsSettings": {
+                "notificationsEnabled": false
+              },
+              "parodyCommentaryFanLabel": "None",
+              "pinnedItems": {
+                "tweetIdsStr": [
+                  "2132757592992797064"
+                ]
+              },
+              "possiblySensitive": false,
+              "privacy": {
+                "_protected": false
+              },
+              "profileBio": {
+                "description": "18y/o | llms | alt: @null2nexus\n$DRKT",
+                "entities": {
+                  "description": {},
+                  "url": {
+                    "urls": [
+                      {
+                        "displayUrl": "pengu.info",
+                        "expandedUrl": "https://pengu.info/",
+                        "indices": [
+                          0,
+                          23
+                        ],
+                        "url": "https://t.co/uVUfIbpSkw"
+                      }
+                    ]
+                  }
+                }
+              },
+              "profileImageShape": "Circle",
+              "profileMetadata": {
+                "profileInterstitialType": ""
+              },
+              "profileTranslation": {
+                "translatorType": "none"
+              },
+              "relationshipCounts": {
+                "followers": 24117,
+                "following": 211
+              },
+              "relationshipPerspectives": {
+                "blockedBy": false,
+                "blocking": false,
+                "followedBy": false,
+                "following": false,
+                "liveFollowing": false,
+                "muting": false
+              },
+              "restId": "1927056941534019584",
+              "superFollowEligible": false,
+              "superFollowedBy": false,
+              "superFollowing": false,
+              "tweetCounts": {
+                "mediaTweets": 137,
+                "tweets": 1318
+              },
+              "verification": {
+                "verified": false
+              },
+              "website": {
+                "url": "https://t.co/uVUfIbpSkw"
+              }
+            }
+          }
+        },
+        "editControl": {
+          "editTweetIds": [
+            "2132757592992797064"
+          ],
+          "editableUntilMsecs": "1797327609000",
+          "editsRemaining": "5",
+          "isEditEligible": false
+        },
+        "grokAnalysisButton": true,
+        "grokTranslatedPostWithAvailability": {
+          "isAvailable": false
+        },
+        "hasBirdwatchNotes": false,
+        "isTranslatable": true,
+        "legacy": {
+          "bookmarkCount": 11571,
+          "bookmarked": false,
+          "conversationIdStr": "2132757592992797064",
+          "createdAt": "Tue Dec 15 08:40:09 +0000 2026",
+          "displayTextRange": [
+            0,
+            148
+          ],
+          "entities": {
+            "urls": [
+              {
+                "displayUrl": "darekato.pengu.info",
+                "expandedUrl": "https://darekato.pengu.info",
+                "indices": [
+                  125,
+                  148
+                ],
+                "url": "https://t.co/oKAikVSDwL"
+              }
+            ]
+          },
+          "favoriteCount": 9878,
+          "favorited": false,
+          "fullText": "「だれかとチャット」を大幅リニューアルしました！🎉\n\n今回は見た目も中身もしっかり強化して、\n\n・接続が切れにくく安定化\n・スパム対策の強化\n・UIの改善でより使いやすく\n\nを行いました。\nこれまで以上に快適に話せるので、ぜひ覗いてみてください👇 \nhttps://t.co/oKAikVSDwL",
+          "idStr": "2132757592992797064",
+          "isQuoteStatus": true,
+          "lang": "ja",
+          "possiblySensitive": false,
+          "possiblySensitiveEditable": true,
+          "quoteCount": 302,
+          "quotedStatusIdStr": "2130776860560867427",
+          "quotedStatusPermalink": {
+            "display": "x.com/penguin_expo/s…",
+            "expanded": "https://twitter.com/penguin_expo/status/2130776860560867427",
+            "url": "https://t.co/c69xlXDtG2"
+          },
+          "replyCount": 88,
+          "retweetCount": 771,
+          "retweeted": false,
+          "userIdStr": "1927056941534019584"
+        },
+        "nestedQuotedTweetResults": {
+          "result": {
+            "typename": "Tweet",
+            "card": {
+              "legacy": {
+                "bindingValues": [
+                  {
+                    "key": "description",
+                    "value": {
+                      "stringValue": "知らない誰かと、ちょっと話そう。登録なしの日本語1対1ランダムチャット。",
+                      "type": "STRING"
+                    }
+                  },
+                  {
+                    "key": "domain",
+                    "value": {
+                      "stringValue": "darekato.pengu.info",
+                      "type": "STRING"
+                    }
+                  },
+                  {
+                    "key": "vanity_url",
+                    "value": {
+                      "scribeKey": "vanity_url",
+                      "stringValue": "darekato.pengu.info",
+                      "type": "STRING"
+                    }
+                  },
+                  {
+                    "key": "title",
+                    "value": {
+                      "stringValue": "だれかとチャット",
+                      "type": "STRING"
+                    }
+                  },
+                  {
+                    "key": "card_url",
+                    "value": {
+                      "scribeKey": "card_url",
+                      "stringValue": "https://t.co/Ognp3fNKNT",
+                      "type": "STRING"
+                    }
+                  }
+                ],
+                "cardPlatform": {
+                  "platform": {
+                    "audience": {
+                      "name": "production"
+                    },
+                    "device": {
+                      "name": "Swift",
+                      "version": "12"
+                    }
+                  }
+                },
+                "name": "summary_large_image",
+                "url": "https://t.co/Ognp3fNKNT",
+                "userRefsResults": []
+              },
+              "restId": "https://t.co/Ognp3fNKNT"
+            },
+            "core": {
+              "userResults": {
+                "result": {
+                  "typename": "User",
+                  "actionCounts": {
+                    "favoritesCount": 4144
+                  },
+                  "affiliatesHighlightedLabel": {},
+                  "avatar": {
+                    "imageUrl": "https://pbs.twimg.com/profile_images/1927058675505520640/KACorS_7_normal.jpg"
+                  },
+                  "banner": {
+                    "imageUrl": "https://pbs.twimg.com/profile_banners/1927056941534019584/1754806469"
+                  },
+                  "core": {
+                    "createdAt": "Mon May 26 17:39:19 +0000 2025",
+                    "name": "ペンギン@expo2027",
+                    "screenName": "penguin_expo"
+                  },
+                  "followRequestSent": false,
+                  "hasGraduatedAccess": true,
+                  "id": "VXNlcjoxOTI3MDU2OTQxNTM0MDE5NTg0",
+                  "isBlueVerified": true,
+                  "location": {
+                    "location": ""
+                  },
+                  "mediaPermissions": {
+                    "canMediaTag": false
+                  },
+                  "notificationsSettings": {
+                    "notificationsEnabled": false
+                  },
+                  "parodyCommentaryFanLabel": "None",
+                  "pinnedItems": {
+                    "tweetIdsStr": [
+                      "2132757592992797064"
+                    ]
+                  },
+                  "possiblySensitive": false,
+                  "privacy": {
+                    "_protected": false
+                  },
+                  "profileBio": {
+                    "description": "18y/o | llms | alt: @null2nexus\n$DRKT",
+                    "entities": {
+                      "description": {},
+                      "url": {
+                        "urls": [
+                          {
+                            "displayUrl": "pengu.info",
+                            "expandedUrl": "https://pengu.info/",
+                            "indices": [
+                              0,
+                              23
+                            ],
+                            "url": "https://t.co/uVUfIbpSkw"
+                          }
+                        ]
+                      }
+                    }
+                  },
+                  "profileImageShape": "Circle",
+                  "profileMetadata": {
+                    "profileInterstitialType": ""
+                  },
+                  "profileTranslation": {
+                    "translatorType": "none"
+                  },
+                  "relationshipCounts": {
+                    "followers": 24117,
+                    "following": 211
+                  },
+                  "relationshipPerspectives": {
+                    "blockedBy": false,
+                    "blocking": false,
+                    "followedBy": false,
+                    "following": false,
+                    "liveFollowing": false,
+                    "muting": false
+                  },
+                  "restId": "1927056941534019584",
+                  "superFollowEligible": false,
+                  "superFollowedBy": false,
+                  "superFollowing": false,
+                  "tweetCounts": {
+                    "mediaTweets": 137,
+                    "tweets": 1318
+                  },
+                  "verification": {
+                    "verified": false
+                  },
+                  "website": {
+                    "url": "https://t.co/uVUfIbpSkw"
+                  }
+                }
+              }
+            },
+            "editControl": {
+              "editTweetIds": [
+                "2130776860560867427"
+              ],
+              "editableUntilMsecs": "1796855366000",
+              "editsRemaining": "5",
+              "isEditEligible": false
+            },
+            "grokAnalysisButton": true,
+            "grokTranslatedPostWithAvailability": {
+              "isAvailable": false
+            },
+            "hasBirdwatchNotes": true,
+            "isTranslatable": true,
+            "legacy": {
+              "bookmarkCount": 217658,
+              "bookmarked": false,
+              "conversationIdStr": "2130776860560867427",
+              "createdAt": "Wed Dec 09 21:29:26 +0000 2026",
+              "displayTextRange": [
+                0,
+                124
+              ],
+              "entities": {
+                "urls": [
+                  {
+                    "displayUrl": "darekato.pengu.info",
+                    "expandedUrl": "https://darekato.pengu.info/",
+                    "indices": [
+                      101,
+                      124
+                    ],
+                    "url": "https://t.co/Ognp3fNKNT"
+                  }
+                ]
+              },
+              "favoriteCount": 157285,
+              "favorited": false,
+              "fullText": "今話題のランダムに選ばれた1人の見知らぬ人とチャットできるサイトの日本語版作ってみました！\n日本人としかマッチングしないので日本人と会話したい方はどうぞ\n鯖落ちしてたので代わりのサイト作りました．\n↓\nhttps://t.co/Ognp3fNKNT",
+              "idStr": "2130776860560867427",
+              "isQuoteStatus": true,
+              "lang": "ja",
+              "possiblySensitive": false,
+              "possiblySensitiveEditable": true,
+              "quoteCount": 27102,
+              "quotedStatusIdStr": "2130719824246657214",
+              "quotedStatusPermalink": {
+                "display": "x.com/nanashistudy26…",
+                "expanded": "https://twitter.com/nanashistudy26/status/2130719824246657214",
+                "url": "https://t.co/qPLDUDsRVZ"
+              },
+              "replyCount": 2348,
+              "retweetCount": 16008,
+              "retweeted": false,
+              "userIdStr": "1927056941534019584"
+            },
+            "quotedRefResult": {
+              "result": {
+                "typename": "Tweet",
+                "restId": "2130719824246657214"
+              }
+            },
+            "restId": "2130776860560867427",
+            "unmentionData": {},
+            "views": {
+              "count": "110679603",
+              "state": "EnabledWithCount"
+            }
+          }
+        },
+        "quotedRefResult": {
+          "result": {
+            "typename": "Tweet",
+            "restId": "2130776860560867427"
+          }
+        },
+        "restId": "2132757592992797064",
+        "unmentionData": {},
+        "views": {
+          "count": "2320077",
+          "state": "EnabledWithCount"
+        }
+      }
+    },
+    "tweet": {
+      "typename": "Tweet",
+      "card": {
+        "legacy": {
+          "bindingValues": [
+            {
+              "key": "description",
+              "value": {
+                "stringValue": "知らない誰かと、ちょっと話そう。登録なしの日本語1対1ランダムチャット。",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "domain",
+              "value": {
+                "stringValue": "darekato.pengu.info",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "vanity_url",
+              "value": {
+                "scribeKey": "vanity_url",
+                "stringValue": "darekato.pengu.info",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "title",
+              "value": {
+                "stringValue": "だれかとチャット",
+                "type": "STRING"
+              }
+            },
+            {
+              "key": "card_url",
+              "value": {
+                "scribeKey": "card_url",
+                "stringValue": "https://t.co/oKAikVSDwL",
+                "type": "STRING"
+              }
+            }
+          ],
+          "cardPlatform": {
+            "platform": {
+              "audience": {
+                "name": "production"
+              },
+              "device": {
+                "name": "Swift",
+                "version": "12"
+              }
+            }
+          },
+          "name": "summary_large_image",
+          "url": "https://t.co/oKAikVSDwL",
+          "userRefsResults": []
+        },
+        "restId": "https://t.co/oKAikVSDwL"
+      },
+      "core": {
+        "userResults": {
+          "result": {
+            "typename": "User",
+            "actionCounts": {
+              "favoritesCount": 4144
+            },
+            "affiliatesHighlightedLabel": {},
+            "avatar": {
+              "imageUrl": "https://pbs.twimg.com/profile_images/1927058675505520640/KACorS_7_normal.jpg"
+            },
+            "banner": {
+              "imageUrl": "https://pbs.twimg.com/profile_banners/1927056941534019584/1754806469"
+            },
+            "core": {
+              "createdAt": "Mon May 26 17:39:19 +0000 2025",
+              "name": "ペンギン@expo2027",
+              "screenName": "penguin_expo"
+            },
+            "followRequestSent": false,
+            "hasGraduatedAccess": true,
+            "id": "VXNlcjoxOTI3MDU2OTQxNTM0MDE5NTg0",
+            "isBlueVerified": true,
+            "location": {
+              "location": ""
+            },
+            "mediaPermissions": {
+              "canMediaTag": false
+            },
+            "notificationsSettings": {
+              "notificationsEnabled": false
+            },
+            "parodyCommentaryFanLabel": "None",
+            "pinnedItems": {
+              "tweetIdsStr": [
+                "2132757592992797064"
+              ]
+            },
+            "possiblySensitive": false,
+            "privacy": {
+              "_protected": false
+            },
+            "profileBio": {
+              "description": "18y/o | llms | alt: @null2nexus\n$DRKT",
+              "entities": {
+                "description": {},
+                "url": {
+                  "urls": [
+                    {
+                      "displayUrl": "pengu.info",
+                      "expandedUrl": "https://pengu.info/",
+                      "indices": [
+                        0,
+                        23
+                      ],
+                      "url": "https://t.co/uVUfIbpSkw"
+                    }
+                  ]
+                }
+              }
+            },
+            "profileImageShape": "Circle",
+            "profileMetadata": {
+              "profileInterstitialType": ""
+            },
+            "profileTranslation": {
+              "translatorType": "none"
+            },
+            "relationshipCounts": {
+              "followers": 24117,
+              "following": 211
+            },
+            "relationshipPerspectives": {
+              "blockedBy": false,
+              "blocking": false,
+              "followedBy": false,
+              "following": false,
+              "liveFollowing": false,
+              "muting": false
+            },
+            "restId": "1927056941534019584",
+            "superFollowEligible": false,
+            "superFollowedBy": false,
+            "superFollowing": false,
+            "tweetCounts": {
+              "mediaTweets": 137,
+              "tweets": 1318
+            },
+            "verification": {
+              "verified": false
+            },
+            "website": {
+              "url": "https://t.co/uVUfIbpSkw"
+            }
+          }
+        }
+      },
+      "editControl": {
+        "editTweetIds": [
+          "2132757592992797064"
+        ],
+        "editableUntilMsecs": "1797327609000",
+        "editsRemaining": "5",
+        "isEditEligible": false
+      },
+      "grokAnalysisButton": true,
+      "grokTranslatedPostWithAvailability": {
+        "isAvailable": false
+      },
+      "hasBirdwatchNotes": false,
+      "isTranslatable": true,
+      "legacy": {
+        "bookmarkCount": 11571,
+        "bookmarked": false,
+        "conversationIdStr": "2132757592992797064",
+        "createdAt": "Tue Dec 15 08:40:09 +0000 2026",
+        "displayTextRange": [
+          0,
+          148
+        ],
+        "entities": {
+          "urls": [
+            {
+              "displayUrl": "darekato.pengu.info",
+              "expandedUrl": "https://darekato.pengu.info",
+              "indices": [
+                125,
+                148
+              ],
+              "url": "https://t.co/oKAikVSDwL"
+            }
+          ]
+        },
+        "favoriteCount": 9878,
+        "favorited": false,
+        "fullText": "「だれかとチャット」を大幅リニューアルしました！🎉\n\n今回は見た目も中身もしっかり強化して、\n\n・接続が切れにくく安定化\n・スパム対策の強化\n・UIの改善でより使いやすく\n\nを行いました。\nこれまで以上に快適に話せるので、ぜひ覗いてみてください👇 \nhttps://t.co/oKAikVSDwL",
+        "idStr": "2132757592992797064",
+        "isQuoteStatus": true,
+        "lang": "ja",
+        "possiblySensitive": false,
+        "possiblySensitiveEditable": true,
+        "quoteCount": 302,
+        "quotedStatusIdStr": "2130776860560867427",
+        "quotedStatusPermalink": {
+          "display": "x.com/penguin_expo/s…",
+          "expanded": "https://twitter.com/penguin_expo/status/2130776860560867427",
+          "url": "https://t.co/c69xlXDtG2"
+        },
+        "replyCount": 88,
+        "retweetCount": 771,
+        "retweeted": false,
+        "userIdStr": "1927056941534019584"
+      },
+      "nestedQuotedTweetResults": {
+        "result": {
+          "typename": "Tweet",
+          "card": {
+            "legacy": {
+              "bindingValues": [
+                {
+                  "key": "description",
+                  "value": {
+                    "stringValue": "知らない誰かと、ちょっと話そう。登録なしの日本語1対1ランダムチャット。",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "domain",
+                  "value": {
+                    "stringValue": "darekato.pengu.info",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "vanity_url",
+                  "value": {
+                    "scribeKey": "vanity_url",
+                    "stringValue": "darekato.pengu.info",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "title",
+                  "value": {
+                    "stringValue": "だれかとチャット",
+                    "type": "STRING"
+                  }
+                },
+                {
+                  "key": "card_url",
+                  "value": {
+                    "scribeKey": "card_url",
+                    "stringValue": "https://t.co/Ognp3fNKNT",
+                    "type": "STRING"
+                  }
+                }
+              ],
+              "cardPlatform": {
+                "platform": {
+                  "audience": {
+                    "name": "production"
+                  },
+                  "device": {
+                    "name": "Swift",
+                    "version": "12"
+                  }
+                }
+              },
+              "name": "summary_large_image",
+              "url": "https://t.co/Ognp3fNKNT",
+              "userRefsResults": []
+            },
+            "restId": "https://t.co/Ognp3fNKNT"
+          },
+          "core": {
+            "userResults": {
+              "result": {
+                "typename": "User",
+                "actionCounts": {
+                  "favoritesCount": 4144
+                },
+                "affiliatesHighlightedLabel": {},
+                "avatar": {
+                  "imageUrl": "https://pbs.twimg.com/profile_images/1927058675505520640/KACorS_7_normal.jpg"
+                },
+                "banner": {
+                  "imageUrl": "https://pbs.twimg.com/profile_banners/1927056941534019584/1754806469"
+                },
+                "core": {
+                  "createdAt": "Mon May 26 17:39:19 +0000 2025",
+                  "name": "ペンギン@expo2027",
+                  "screenName": "penguin_expo"
+                },
+                "followRequestSent": false,
+                "hasGraduatedAccess": true,
+                "id": "VXNlcjoxOTI3MDU2OTQxNTM0MDE5NTg0",
+                "isBlueVerified": true,
+                "location": {
+                  "location": ""
+                },
+                "mediaPermissions": {
+                  "canMediaTag": false
+                },
+                "notificationsSettings": {
+                  "notificationsEnabled": false
+                },
+                "parodyCommentaryFanLabel": "None",
+                "pinnedItems": {
+                  "tweetIdsStr": [
+                    "2132757592992797064"
+                  ]
+                },
+                "possiblySensitive": false,
+                "privacy": {
+                  "_protected": false
+                },
+                "profileBio": {
+                  "description": "18y/o | llms | alt: @null2nexus\n$DRKT",
+                  "entities": {
+                    "description": {},
+                    "url": {
+                      "urls": [
+                        {
+                          "displayUrl": "pengu.info",
+                          "expandedUrl": "https://pengu.info/",
+                          "indices": [
+                            0,
+                            23
+                          ],
+                          "url": "https://t.co/uVUfIbpSkw"
+                        }
+                      ]
+                    }
+                  }
+                },
+                "profileImageShape": "Circle",
+                "profileMetadata": {
+                  "profileInterstitialType": ""
+                },
+                "profileTranslation": {
+                  "translatorType": "none"
+                },
+                "relationshipCounts": {
+                  "followers": 24117,
+                  "following": 211
+                },
+                "relationshipPerspectives": {
+                  "blockedBy": false,
+                  "blocking": false,
+                  "followedBy": false,
+                  "following": false,
+                  "liveFollowing": false,
+                  "muting": false
+                },
+                "restId": "1927056941534019584",
+                "superFollowEligible": false,
+                "superFollowedBy": false,
+                "superFollowing": false,
+                "tweetCounts": {
+                  "mediaTweets": 137,
+                  "tweets": 1318
+                },
+                "verification": {
+                  "verified": false
+                },
+                "website": {
+                  "url": "https://t.co/uVUfIbpSkw"
+                }
+              }
+            }
+          },
+          "editControl": {
+            "editTweetIds": [
+              "2130776860560867427"
+            ],
+            "editableUntilMsecs": "1796855366000",
+            "editsRemaining": "5",
+            "isEditEligible": false
+          },
+          "grokAnalysisButton": true,
+          "grokTranslatedPostWithAvailability": {
+            "isAvailable": false
+          },
+          "hasBirdwatchNotes": true,
+          "isTranslatable": true,
+          "legacy": {
+            "bookmarkCount": 217658,
+            "bookmarked": false,
+            "conversationIdStr": "2130776860560867427",
+            "createdAt": "Wed Dec 09 21:29:26 +0000 2026",
+            "displayTextRange": [
+              0,
+              124
+            ],
+            "entities": {
+              "urls": [
+                {
+                  "displayUrl": "darekato.pengu.info",
+                  "expandedUrl": "https://darekato.pengu.info/",
+                  "indices": [
+                    101,
+                    124
+                  ],
+                  "url": "https://t.co/Ognp3fNKNT"
+                }
+              ]
+            },
+            "favoriteCount": 157285,
+            "favorited": false,
+            "fullText": "今話題のランダムに選ばれた1人の見知らぬ人とチャットできるサイトの日本語版作ってみました！\n日本人としかマッチングしないので日本人と会話したい方はどうぞ\n鯖落ちしてたので代わりのサイト作りました．\n↓\nhttps://t.co/Ognp3fNKNT",
+            "idStr": "2130776860560867427",
+            "isQuoteStatus": true,
+            "lang": "ja",
+            "possiblySensitive": false,
+            "possiblySensitiveEditable": true,
+            "quoteCount": 27102,
+            "quotedStatusIdStr": "2130719824246657214",
+            "quotedStatusPermalink": {
+              "display": "x.com/nanashistudy26…",
+              "expanded": "https://twitter.com/nanashistudy26/status/2130719824246657214",
+              "url": "https://t.co/qPLDUDsRVZ"
+            },
+            "replyCount": 2348,
+            "retweetCount": 16008,
+            "retweeted": false,
+            "userIdStr": "1927056941534019584"
+          },
+          "quotedRefResult": {
+            "result": {
+              "typename": "Tweet",
+              "restId": "2130719824246657214"
+            }
+          },
+          "restId": "2130776860560867427",
+          "unmentionData": {},
+          "views": {
+            "count": "110679603",
+            "state": "EnabledWithCount"
+          }
+        }
+      },
+      "quotedRefResult": {
+        "result": {
+          "typename": "Tweet",
+          "restId": "2130776860560867427"
+        }
+      },
+      "restId": "2132757592992797064",
+      "unmentionData": {},
+      "views": {
+        "count": "2320077",
+        "state": "EnabledWithCount"
+      }
+    },
+    "user": {
+      "typename": "User",
+      "actionCounts": {
+        "favoritesCount": 4144
+      },
+      "affiliatesHighlightedLabel": {},
+      "avatar": {
+        "imageUrl": "https://pbs.twimg.com/profile_images/1927058675505520640/KACorS_7_normal.jpg"
+      },
+      "banner": {
+        "imageUrl": "https://pbs.twimg.com/profile_banners/1927056941534019584/1754806469"
+      },
+      "core": {
+        "createdAt": "Mon May 26 17:39:19 +0000 2025",
+        "name": "ペンギン@expo2027",
+        "screenName": "penguin_expo"
+      },
+      "followRequestSent": false,
+      "hasGraduatedAccess": true,
+      "id": "VXNlcjoxOTI3MDU2OTQxNTM0MDE5NTg0",
+      "isBlueVerified": true,
+      "location": {
+        "location": ""
+      },
+      "mediaPermissions": {
+        "canMediaTag": false
+      },
+      "notificationsSettings": {
+        "notificationsEnabled": false
+      },
+      "parodyCommentaryFanLabel": "None",
+      "pinnedItems": {
+        "tweetIdsStr": [
+          "2132757592992797064"
+        ]
+      },
+      "possiblySensitive": false,
+      "privacy": {
+        "_protected": false
+      },
+      "profileBio": {
+        "description": "18y/o | llms | alt: @null2nexus\n$DRKT",
+        "entities": {
+          "description": {},
+          "url": {
+            "urls": [
+              {
+                "displayUrl": "pengu.info",
+                "expandedUrl": "https://pengu.info/",
+                "indices": [
+                  0,
+                  23
+                ],
+                "url": "https://t.co/uVUfIbpSkw"
+              }
+            ]
+          }
+        }
+      },
+      "profileImageShape": "Circle",
+      "profileMetadata": {
+        "profileInterstitialType": ""
+      },
+      "profileTranslation": {
+        "translatorType": "none"
+      },
+      "relationshipCounts": {
+        "followers": 24117,
+        "following": 211
+      },
+      "relationshipPerspectives": {
+        "blockedBy": false,
+        "blocking": false,
+        "followedBy": false,
+        "following": false,
+        "liveFollowing": false,
+        "muting": false
+      },
+      "restId": "1927056941534019584",
+      "superFollowEligible": false,
+      "superFollowedBy": false,
+      "superFollowing": false,
+      "tweetCounts": {
+        "mediaTweets": 137,
+        "tweets": 1318
+      },
+      "verification": {
+        "verified": false
+      },
+      "website": {
+        "url": "https://t.co/uVUfIbpSkw"
+      }
+    },
+    "replies": []
+  }
+}
