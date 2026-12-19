@@ -1,0 +1,1378 @@
+{
+  "raw": {
+    "result": {
+      "typename": "Tweet",
+      "cashtagAttachments": [],
+      "core": {
+        "userResults": {
+          "result": {
+            "typename": "User",
+            "actionCounts": {
+              "favoritesCount": 694
+            },
+            "affiliatesHighlightedLabel": {},
+            "avatar": {
+              "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+            },
+            "banner": {
+              "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+            },
+            "core": {
+              "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+              "name": "教養人",
+              "screenName": "299792457_"
+            },
+            "followRequestSent": false,
+            "hasGraduatedAccess": true,
+            "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+            "isBlueVerified": false,
+            "location": {
+              "location": ""
+            },
+            "mediaPermissions": {
+              "canMediaTag": false
+            },
+            "notificationsSettings": {
+              "notificationsEnabled": false
+            },
+            "parodyCommentaryFanLabel": "None",
+            "pinnedItems": {
+              "tweetIdsStr": [
+                "2083383324878471254"
+              ]
+            },
+            "possiblySensitive": false,
+            "privacy": {
+              "_protected": false
+            },
+            "profileBio": {
+              "description": "フレネミー",
+              "entities": {
+                "description": {}
+              }
+            },
+            "profileDescriptionLanguage": "ja",
+            "profileImageShape": "Circle",
+            "profileMetadata": {
+              "profileInterstitialType": ""
+            },
+            "profileTranslation": {
+              "translatorType": "none"
+            },
+            "relationshipCounts": {
+              "followers": 46,
+              "following": 51
+            },
+            "relationshipPerspectives": {
+              "blockedBy": false,
+              "blocking": false,
+              "followedBy": false,
+              "following": false,
+              "liveFollowing": false,
+              "muting": false
+            },
+            "restId": "1966785609529483264",
+            "superFollowEligible": false,
+            "superFollowedBy": false,
+            "superFollowing": false,
+            "tweetCounts": {
+              "mediaTweets": 34,
+              "tweets": 226
+            },
+            "verification": {
+              "verified": false
+            },
+            "website": {
+              "url": ""
+            }
+          }
+        }
+      },
+      "editControl": {
+        "editTweetIds": [
+          "2134302016717656322"
+        ],
+        "editableUntilMsecs": "1797695828000",
+        "editsRemaining": "5",
+        "isEditEligible": true
+      },
+      "grokAnalysisButton": true,
+      "grokAnnotations": {
+        "isImageEditableByGrok": true
+      },
+      "grokTranslatedPostWithAvailability": {
+        "isAvailable": false
+      },
+      "hasBirdwatchNotes": false,
+      "isTranslatable": false,
+      "legacy": {
+        "bookmarkCount": 0,
+        "bookmarked": false,
+        "conversationIdStr": "2134302016717656322",
+        "createdAt": "Sat Dec 19 14:57:08 +0000 2026",
+        "displayTextRange": [
+          0,
+          0
+        ],
+        "entities": {
+          "media": [
+            {
+              "allowDownloadStatus": {
+                "allowDownload": true
+              },
+              "displayUrl": "pic.x.com/ij7dMB5TtS",
+              "expandedUrl": "https://x.com/299792457_/status/2134302016717656322/photo/1",
+              "extMediaAvailability": {
+                "status": "Available"
+              },
+              "features": {
+                "large": {
+                  "faces": []
+                },
+                "medium": {
+                  "faces": []
+                },
+                "orig": {
+                  "faces": []
+                },
+                "small": {
+                  "faces": []
+                }
+              },
+              "idStr": "2134302012020072448",
+              "indices": [
+                0,
+                23
+              ],
+              "mediaKey": "3_2134302012020072448",
+              "mediaResults": {
+                "result": {
+                  "mediaKey": "3_2134302012020072448"
+                }
+              },
+              "mediaUrlHttps": "https://pbs.twimg.com/media/HZ6QXzXboAAnAUV.jpg",
+              "originalInfo": {
+                "focusRects": [
+                  {
+                    "h": 654,
+                    "w": 1168,
+                    "x": 0,
+                    "y": 132
+                  },
+                  {
+                    "h": 1168,
+                    "w": 1168,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 1332,
+                    "w": 1168,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1024,
+                    "x": 144,
+                    "y": 0
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1168,
+                    "x": 0,
+                    "y": 0
+                  }
+                ],
+                "height": 2048,
+                "width": 1168
+              },
+              "sizes": {
+                "large": {
+                  "h": 2048,
+                  "resize": "fit",
+                  "w": 1168
+                },
+                "medium": {
+                  "h": 1200,
+                  "resize": "fit",
+                  "w": 684
+                },
+                "small": {
+                  "h": 680,
+                  "resize": "fit",
+                  "w": 388
+                },
+                "thumb": {
+                  "h": 150,
+                  "resize": "crop",
+                  "w": 150
+                }
+              },
+              "type": "photo",
+              "url": "https://t.co/ij7dMB5TtS"
+            }
+          ]
+        },
+        "extendedEntities": {
+          "media": [
+            {
+              "allowDownloadStatus": {
+                "allowDownload": true
+              },
+              "displayUrl": "pic.x.com/ij7dMB5TtS",
+              "expandedUrl": "https://x.com/299792457_/status/2134302016717656322/photo/1",
+              "extMediaAvailability": {
+                "status": "Available"
+              },
+              "features": {
+                "large": {
+                  "faces": []
+                },
+                "medium": {
+                  "faces": []
+                },
+                "orig": {
+                  "faces": []
+                },
+                "small": {
+                  "faces": []
+                }
+              },
+              "idStr": "2134302012020072448",
+              "indices": [
+                0,
+                23
+              ],
+              "mediaKey": "3_2134302012020072448",
+              "mediaResults": {
+                "result": {
+                  "mediaKey": "3_2134302012020072448"
+                }
+              },
+              "mediaUrlHttps": "https://pbs.twimg.com/media/HZ6QXzXboAAnAUV.jpg",
+              "originalInfo": {
+                "focusRects": [
+                  {
+                    "h": 654,
+                    "w": 1168,
+                    "x": 0,
+                    "y": 132
+                  },
+                  {
+                    "h": 1168,
+                    "w": 1168,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 1332,
+                    "w": 1168,
+                    "x": 0,
+                    "y": 0
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1024,
+                    "x": 144,
+                    "y": 0
+                  },
+                  {
+                    "h": 2048,
+                    "w": 1168,
+                    "x": 0,
+                    "y": 0
+                  }
+                ],
+                "height": 2048,
+                "width": 1168
+              },
+              "sizes": {
+                "large": {
+                  "h": 2048,
+                  "resize": "fit",
+                  "w": 1168
+                },
+                "medium": {
+                  "h": 1200,
+                  "resize": "fit",
+                  "w": 684
+                },
+                "small": {
+                  "h": 680,
+                  "resize": "fit",
+                  "w": 388
+                },
+                "thumb": {
+                  "h": 150,
+                  "resize": "crop",
+                  "w": 150
+                }
+              },
+              "type": "photo",
+              "url": "https://t.co/ij7dMB5TtS"
+            }
+          ]
+        },
+        "favoriteCount": 8,
+        "favorited": false,
+        "fullText": "https://t.co/ij7dMB5TtS",
+        "idStr": "2134302016717656322",
+        "isQuoteStatus": true,
+        "lang": "zxx",
+        "possiblySensitive": false,
+        "possiblySensitiveEditable": true,
+        "quoteCount": 0,
+        "quotedStatusIdStr": "2134286042153062794",
+        "quotedStatusPermalink": {
+          "display": "x.com/299792457_/sta…",
+          "expanded": "https://twitter.com/299792457_/status/2134286042153062794",
+          "url": "https://t.co/hxFpt1As2n"
+        },
+        "replyCount": 0,
+        "retweetCount": 0,
+        "retweeted": false,
+        "userIdStr": "1966785609529483264"
+      },
+      "quotedStatusResult": {
+        "result": {
+          "typename": "Tweet",
+          "core": {
+            "userResults": {
+              "result": {
+                "typename": "User",
+                "actionCounts": {
+                  "favoritesCount": 694
+                },
+                "affiliatesHighlightedLabel": {},
+                "avatar": {
+                  "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+                },
+                "banner": {
+                  "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+                },
+                "core": {
+                  "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+                  "name": "教養人",
+                  "screenName": "299792457_"
+                },
+                "followRequestSent": false,
+                "hasGraduatedAccess": true,
+                "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+                "isBlueVerified": false,
+                "location": {
+                  "location": ""
+                },
+                "mediaPermissions": {
+                  "canMediaTag": false
+                },
+                "notificationsSettings": {
+                  "notificationsEnabled": false
+                },
+                "parodyCommentaryFanLabel": "None",
+                "pinnedItems": {
+                  "tweetIdsStr": [
+                    "2083383324878471254"
+                  ]
+                },
+                "possiblySensitive": false,
+                "privacy": {
+                  "_protected": false
+                },
+                "profileBio": {
+                  "description": "フレネミー",
+                  "entities": {
+                    "description": {}
+                  }
+                },
+                "profileDescriptionLanguage": "ja",
+                "profileImageShape": "Circle",
+                "profileMetadata": {
+                  "profileInterstitialType": ""
+                },
+                "profileTranslation": {
+                  "translatorType": "none"
+                },
+                "relationshipCounts": {
+                  "followers": 46,
+                  "following": 51
+                },
+                "relationshipPerspectives": {
+                  "blockedBy": false,
+                  "blocking": false,
+                  "followedBy": false,
+                  "following": false,
+                  "liveFollowing": false,
+                  "muting": false
+                },
+                "restId": "1966785609529483264",
+                "superFollowEligible": false,
+                "superFollowedBy": false,
+                "superFollowing": false,
+                "tweetCounts": {
+                  "mediaTweets": 34,
+                  "tweets": 226
+                },
+                "verification": {
+                  "verified": false
+                },
+                "website": {
+                  "url": ""
+                }
+              }
+            }
+          },
+          "editControl": {
+            "editTweetIds": [
+              "2134286042153062794"
+            ],
+            "editableUntilMsecs": "1797692020000",
+            "editsRemaining": "5",
+            "isEditEligible": true
+          },
+          "grokAnalysisButton": true,
+          "grokTranslatedPostWithAvailability": {
+            "isAvailable": false
+          },
+          "hasBirdwatchNotes": false,
+          "isTranslatable": true,
+          "legacy": {
+            "bookmarkCount": 0,
+            "bookmarked": false,
+            "conversationIdStr": "2134286042153062794",
+            "createdAt": "Sat Dec 19 13:53:40 +0000 2026",
+            "displayTextRange": [
+              0,
+              38
+            ],
+            "entities": {},
+            "favoriteCount": 0,
+            "favorited": false,
+            "fullText": "浪人界隈の女さん見てたら本当に体調悪くなった\n比喩とかではなく本当に吐きそう",
+            "idStr": "2134286042153062794",
+            "isQuoteStatus": false,
+            "lang": "ja",
+            "quoteCount": 1,
+            "replyCount": 0,
+            "retweetCount": 0,
+            "retweeted": false,
+            "userIdStr": "1966785609529483264"
+          },
+          "restId": "2134286042153062794",
+          "unmentionData": {},
+          "views": {
+            "count": "254",
+            "state": "EnabledWithCount"
+          }
+        }
+      },
+      "restId": "2134302016717656322",
+      "unmentionData": {},
+      "views": {
+        "count": "226",
+        "state": "EnabledWithCount"
+      }
+    }
+  },
+  "tweet": {
+    "typename": "Tweet",
+    "cashtagAttachments": [],
+    "core": {
+      "userResults": {
+        "result": {
+          "typename": "User",
+          "actionCounts": {
+            "favoritesCount": 694
+          },
+          "affiliatesHighlightedLabel": {},
+          "avatar": {
+            "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+          },
+          "banner": {
+            "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+          },
+          "core": {
+            "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+            "name": "教養人",
+            "screenName": "299792457_"
+          },
+          "followRequestSent": false,
+          "hasGraduatedAccess": true,
+          "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+          "isBlueVerified": false,
+          "location": {
+            "location": ""
+          },
+          "mediaPermissions": {
+            "canMediaTag": false
+          },
+          "notificationsSettings": {
+            "notificationsEnabled": false
+          },
+          "parodyCommentaryFanLabel": "None",
+          "pinnedItems": {
+            "tweetIdsStr": [
+              "2083383324878471254"
+            ]
+          },
+          "possiblySensitive": false,
+          "privacy": {
+            "_protected": false
+          },
+          "profileBio": {
+            "description": "フレネミー",
+            "entities": {
+              "description": {}
+            }
+          },
+          "profileDescriptionLanguage": "ja",
+          "profileImageShape": "Circle",
+          "profileMetadata": {
+            "profileInterstitialType": ""
+          },
+          "profileTranslation": {
+            "translatorType": "none"
+          },
+          "relationshipCounts": {
+            "followers": 46,
+            "following": 51
+          },
+          "relationshipPerspectives": {
+            "blockedBy": false,
+            "blocking": false,
+            "followedBy": false,
+            "following": false,
+            "liveFollowing": false,
+            "muting": false
+          },
+          "restId": "1966785609529483264",
+          "superFollowEligible": false,
+          "superFollowedBy": false,
+          "superFollowing": false,
+          "tweetCounts": {
+            "mediaTweets": 34,
+            "tweets": 226
+          },
+          "verification": {
+            "verified": false
+          },
+          "website": {
+            "url": ""
+          }
+        }
+      }
+    },
+    "editControl": {
+      "editTweetIds": [
+        "2134302016717656322"
+      ],
+      "editableUntilMsecs": "1797695828000",
+      "editsRemaining": "5",
+      "isEditEligible": true
+    },
+    "grokAnalysisButton": true,
+    "grokAnnotations": {
+      "isImageEditableByGrok": true
+    },
+    "grokTranslatedPostWithAvailability": {
+      "isAvailable": false
+    },
+    "hasBirdwatchNotes": false,
+    "isTranslatable": false,
+    "legacy": {
+      "bookmarkCount": 0,
+      "bookmarked": false,
+      "conversationIdStr": "2134302016717656322",
+      "createdAt": "Sat Dec 19 14:57:08 +0000 2026",
+      "displayTextRange": [
+        0,
+        0
+      ],
+      "entities": {
+        "media": [
+          {
+            "allowDownloadStatus": {
+              "allowDownload": true
+            },
+            "displayUrl": "pic.x.com/ij7dMB5TtS",
+            "expandedUrl": "https://x.com/299792457_/status/2134302016717656322/photo/1",
+            "extMediaAvailability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "medium": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              },
+              "small": {
+                "faces": []
+              }
+            },
+            "idStr": "2134302012020072448",
+            "indices": [
+              0,
+              23
+            ],
+            "mediaKey": "3_2134302012020072448",
+            "mediaResults": {
+              "result": {
+                "mediaKey": "3_2134302012020072448"
+              }
+            },
+            "mediaUrlHttps": "https://pbs.twimg.com/media/HZ6QXzXboAAnAUV.jpg",
+            "originalInfo": {
+              "focusRects": [
+                {
+                  "h": 654,
+                  "w": 1168,
+                  "x": 0,
+                  "y": 132
+                },
+                {
+                  "h": 1168,
+                  "w": 1168,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1332,
+                  "w": 1168,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 2048,
+                  "w": 1024,
+                  "x": 144,
+                  "y": 0
+                },
+                {
+                  "h": 2048,
+                  "w": 1168,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 2048,
+              "width": 1168
+            },
+            "sizes": {
+              "large": {
+                "h": 2048,
+                "resize": "fit",
+                "w": 1168
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 684
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 388
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/ij7dMB5TtS"
+          }
+        ]
+      },
+      "extendedEntities": {
+        "media": [
+          {
+            "allowDownloadStatus": {
+              "allowDownload": true
+            },
+            "displayUrl": "pic.x.com/ij7dMB5TtS",
+            "expandedUrl": "https://x.com/299792457_/status/2134302016717656322/photo/1",
+            "extMediaAvailability": {
+              "status": "Available"
+            },
+            "features": {
+              "large": {
+                "faces": []
+              },
+              "medium": {
+                "faces": []
+              },
+              "orig": {
+                "faces": []
+              },
+              "small": {
+                "faces": []
+              }
+            },
+            "idStr": "2134302012020072448",
+            "indices": [
+              0,
+              23
+            ],
+            "mediaKey": "3_2134302012020072448",
+            "mediaResults": {
+              "result": {
+                "mediaKey": "3_2134302012020072448"
+              }
+            },
+            "mediaUrlHttps": "https://pbs.twimg.com/media/HZ6QXzXboAAnAUV.jpg",
+            "originalInfo": {
+              "focusRects": [
+                {
+                  "h": 654,
+                  "w": 1168,
+                  "x": 0,
+                  "y": 132
+                },
+                {
+                  "h": 1168,
+                  "w": 1168,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 1332,
+                  "w": 1168,
+                  "x": 0,
+                  "y": 0
+                },
+                {
+                  "h": 2048,
+                  "w": 1024,
+                  "x": 144,
+                  "y": 0
+                },
+                {
+                  "h": 2048,
+                  "w": 1168,
+                  "x": 0,
+                  "y": 0
+                }
+              ],
+              "height": 2048,
+              "width": 1168
+            },
+            "sizes": {
+              "large": {
+                "h": 2048,
+                "resize": "fit",
+                "w": 1168
+              },
+              "medium": {
+                "h": 1200,
+                "resize": "fit",
+                "w": 684
+              },
+              "small": {
+                "h": 680,
+                "resize": "fit",
+                "w": 388
+              },
+              "thumb": {
+                "h": 150,
+                "resize": "crop",
+                "w": 150
+              }
+            },
+            "type": "photo",
+            "url": "https://t.co/ij7dMB5TtS"
+          }
+        ]
+      },
+      "favoriteCount": 8,
+      "favorited": false,
+      "fullText": "https://t.co/ij7dMB5TtS",
+      "idStr": "2134302016717656322",
+      "isQuoteStatus": true,
+      "lang": "zxx",
+      "possiblySensitive": false,
+      "possiblySensitiveEditable": true,
+      "quoteCount": 0,
+      "quotedStatusIdStr": "2134286042153062794",
+      "quotedStatusPermalink": {
+        "display": "x.com/299792457_/sta…",
+        "expanded": "https://twitter.com/299792457_/status/2134286042153062794",
+        "url": "https://t.co/hxFpt1As2n"
+      },
+      "replyCount": 0,
+      "retweetCount": 0,
+      "retweeted": false,
+      "userIdStr": "1966785609529483264"
+    },
+    "quotedStatusResult": {
+      "result": {
+        "typename": "Tweet",
+        "core": {
+          "userResults": {
+            "result": {
+              "typename": "User",
+              "actionCounts": {
+                "favoritesCount": 694
+              },
+              "affiliatesHighlightedLabel": {},
+              "avatar": {
+                "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+              },
+              "banner": {
+                "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+              },
+              "core": {
+                "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+                "name": "教養人",
+                "screenName": "299792457_"
+              },
+              "followRequestSent": false,
+              "hasGraduatedAccess": true,
+              "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+              "isBlueVerified": false,
+              "location": {
+                "location": ""
+              },
+              "mediaPermissions": {
+                "canMediaTag": false
+              },
+              "notificationsSettings": {
+                "notificationsEnabled": false
+              },
+              "parodyCommentaryFanLabel": "None",
+              "pinnedItems": {
+                "tweetIdsStr": [
+                  "2083383324878471254"
+                ]
+              },
+              "possiblySensitive": false,
+              "privacy": {
+                "_protected": false
+              },
+              "profileBio": {
+                "description": "フレネミー",
+                "entities": {
+                  "description": {}
+                }
+              },
+              "profileDescriptionLanguage": "ja",
+              "profileImageShape": "Circle",
+              "profileMetadata": {
+                "profileInterstitialType": ""
+              },
+              "profileTranslation": {
+                "translatorType": "none"
+              },
+              "relationshipCounts": {
+                "followers": 46,
+                "following": 51
+              },
+              "relationshipPerspectives": {
+                "blockedBy": false,
+                "blocking": false,
+                "followedBy": false,
+                "following": false,
+                "liveFollowing": false,
+                "muting": false
+              },
+              "restId": "1966785609529483264",
+              "superFollowEligible": false,
+              "superFollowedBy": false,
+              "superFollowing": false,
+              "tweetCounts": {
+                "mediaTweets": 34,
+                "tweets": 226
+              },
+              "verification": {
+                "verified": false
+              },
+              "website": {
+                "url": ""
+              }
+            }
+          }
+        },
+        "editControl": {
+          "editTweetIds": [
+            "2134286042153062794"
+          ],
+          "editableUntilMsecs": "1797692020000",
+          "editsRemaining": "5",
+          "isEditEligible": true
+        },
+        "grokAnalysisButton": true,
+        "grokTranslatedPostWithAvailability": {
+          "isAvailable": false
+        },
+        "hasBirdwatchNotes": false,
+        "isTranslatable": true,
+        "legacy": {
+          "bookmarkCount": 0,
+          "bookmarked": false,
+          "conversationIdStr": "2134286042153062794",
+          "createdAt": "Sat Dec 19 13:53:40 +0000 2026",
+          "displayTextRange": [
+            0,
+            38
+          ],
+          "entities": {},
+          "favoriteCount": 0,
+          "favorited": false,
+          "fullText": "浪人界隈の女さん見てたら本当に体調悪くなった\n比喩とかではなく本当に吐きそう",
+          "idStr": "2134286042153062794",
+          "isQuoteStatus": false,
+          "lang": "ja",
+          "quoteCount": 1,
+          "replyCount": 0,
+          "retweetCount": 0,
+          "retweeted": false,
+          "userIdStr": "1966785609529483264"
+        },
+        "restId": "2134286042153062794",
+        "unmentionData": {},
+        "views": {
+          "count": "254",
+          "state": "EnabledWithCount"
+        }
+      }
+    },
+    "restId": "2134302016717656322",
+    "unmentionData": {},
+    "views": {
+      "count": "226",
+      "state": "EnabledWithCount"
+    }
+  },
+  "user": {
+    "typename": "User",
+    "actionCounts": {
+      "favoritesCount": 694
+    },
+    "affiliatesHighlightedLabel": {},
+    "avatar": {
+      "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+    },
+    "banner": {
+      "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+    },
+    "core": {
+      "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+      "name": "教養人",
+      "screenName": "299792457_"
+    },
+    "followRequestSent": false,
+    "hasGraduatedAccess": true,
+    "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+    "isBlueVerified": false,
+    "location": {
+      "location": ""
+    },
+    "mediaPermissions": {
+      "canMediaTag": false
+    },
+    "notificationsSettings": {
+      "notificationsEnabled": false
+    },
+    "parodyCommentaryFanLabel": "None",
+    "pinnedItems": {
+      "tweetIdsStr": [
+        "2083383324878471254"
+      ]
+    },
+    "possiblySensitive": false,
+    "privacy": {
+      "_protected": false
+    },
+    "profileBio": {
+      "description": "フレネミー",
+      "entities": {
+        "description": {}
+      }
+    },
+    "profileDescriptionLanguage": "ja",
+    "profileImageShape": "Circle",
+    "profileMetadata": {
+      "profileInterstitialType": ""
+    },
+    "profileTranslation": {
+      "translatorType": "none"
+    },
+    "relationshipCounts": {
+      "followers": 46,
+      "following": 51
+    },
+    "relationshipPerspectives": {
+      "blockedBy": false,
+      "blocking": false,
+      "followedBy": false,
+      "following": false,
+      "liveFollowing": false,
+      "muting": false
+    },
+    "restId": "1966785609529483264",
+    "superFollowEligible": false,
+    "superFollowedBy": false,
+    "superFollowing": false,
+    "tweetCounts": {
+      "mediaTweets": 34,
+      "tweets": 226
+    },
+    "verification": {
+      "verified": false
+    },
+    "website": {
+      "url": ""
+    }
+  },
+  "replies": [],
+  "quoted": {
+    "raw": {
+      "result": {
+        "typename": "Tweet",
+        "core": {
+          "userResults": {
+            "result": {
+              "typename": "User",
+              "actionCounts": {
+                "favoritesCount": 694
+              },
+              "affiliatesHighlightedLabel": {},
+              "avatar": {
+                "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+              },
+              "banner": {
+                "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+              },
+              "core": {
+                "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+                "name": "教養人",
+                "screenName": "299792457_"
+              },
+              "followRequestSent": false,
+              "hasGraduatedAccess": true,
+              "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+              "isBlueVerified": false,
+              "location": {
+                "location": ""
+              },
+              "mediaPermissions": {
+                "canMediaTag": false
+              },
+              "notificationsSettings": {
+                "notificationsEnabled": false
+              },
+              "parodyCommentaryFanLabel": "None",
+              "pinnedItems": {
+                "tweetIdsStr": [
+                  "2083383324878471254"
+                ]
+              },
+              "possiblySensitive": false,
+              "privacy": {
+                "_protected": false
+              },
+              "profileBio": {
+                "description": "フレネミー",
+                "entities": {
+                  "description": {}
+                }
+              },
+              "profileDescriptionLanguage": "ja",
+              "profileImageShape": "Circle",
+              "profileMetadata": {
+                "profileInterstitialType": ""
+              },
+              "profileTranslation": {
+                "translatorType": "none"
+              },
+              "relationshipCounts": {
+                "followers": 46,
+                "following": 51
+              },
+              "relationshipPerspectives": {
+                "blockedBy": false,
+                "blocking": false,
+                "followedBy": false,
+                "following": false,
+                "liveFollowing": false,
+                "muting": false
+              },
+              "restId": "1966785609529483264",
+              "superFollowEligible": false,
+              "superFollowedBy": false,
+              "superFollowing": false,
+              "tweetCounts": {
+                "mediaTweets": 34,
+                "tweets": 226
+              },
+              "verification": {
+                "verified": false
+              },
+              "website": {
+                "url": ""
+              }
+            }
+          }
+        },
+        "editControl": {
+          "editTweetIds": [
+            "2134286042153062794"
+          ],
+          "editableUntilMsecs": "1797692020000",
+          "editsRemaining": "5",
+          "isEditEligible": true
+        },
+        "grokAnalysisButton": true,
+        "grokTranslatedPostWithAvailability": {
+          "isAvailable": false
+        },
+        "hasBirdwatchNotes": false,
+        "isTranslatable": true,
+        "legacy": {
+          "bookmarkCount": 0,
+          "bookmarked": false,
+          "conversationIdStr": "2134286042153062794",
+          "createdAt": "Sat Dec 19 13:53:40 +0000 2026",
+          "displayTextRange": [
+            0,
+            38
+          ],
+          "entities": {},
+          "favoriteCount": 0,
+          "favorited": false,
+          "fullText": "浪人界隈の女さん見てたら本当に体調悪くなった\n比喩とかではなく本当に吐きそう",
+          "idStr": "2134286042153062794",
+          "isQuoteStatus": false,
+          "lang": "ja",
+          "quoteCount": 1,
+          "replyCount": 0,
+          "retweetCount": 0,
+          "retweeted": false,
+          "userIdStr": "1966785609529483264"
+        },
+        "restId": "2134286042153062794",
+        "unmentionData": {},
+        "views": {
+          "count": "254",
+          "state": "EnabledWithCount"
+        }
+      }
+    },
+    "tweet": {
+      "typename": "Tweet",
+      "core": {
+        "userResults": {
+          "result": {
+            "typename": "User",
+            "actionCounts": {
+              "favoritesCount": 694
+            },
+            "affiliatesHighlightedLabel": {},
+            "avatar": {
+              "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+            },
+            "banner": {
+              "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+            },
+            "core": {
+              "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+              "name": "教養人",
+              "screenName": "299792457_"
+            },
+            "followRequestSent": false,
+            "hasGraduatedAccess": true,
+            "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+            "isBlueVerified": false,
+            "location": {
+              "location": ""
+            },
+            "mediaPermissions": {
+              "canMediaTag": false
+            },
+            "notificationsSettings": {
+              "notificationsEnabled": false
+            },
+            "parodyCommentaryFanLabel": "None",
+            "pinnedItems": {
+              "tweetIdsStr": [
+                "2083383324878471254"
+              ]
+            },
+            "possiblySensitive": false,
+            "privacy": {
+              "_protected": false
+            },
+            "profileBio": {
+              "description": "フレネミー",
+              "entities": {
+                "description": {}
+              }
+            },
+            "profileDescriptionLanguage": "ja",
+            "profileImageShape": "Circle",
+            "profileMetadata": {
+              "profileInterstitialType": ""
+            },
+            "profileTranslation": {
+              "translatorType": "none"
+            },
+            "relationshipCounts": {
+              "followers": 46,
+              "following": 51
+            },
+            "relationshipPerspectives": {
+              "blockedBy": false,
+              "blocking": false,
+              "followedBy": false,
+              "following": false,
+              "liveFollowing": false,
+              "muting": false
+            },
+            "restId": "1966785609529483264",
+            "superFollowEligible": false,
+            "superFollowedBy": false,
+            "superFollowing": false,
+            "tweetCounts": {
+              "mediaTweets": 34,
+              "tweets": 226
+            },
+            "verification": {
+              "verified": false
+            },
+            "website": {
+              "url": ""
+            }
+          }
+        }
+      },
+      "editControl": {
+        "editTweetIds": [
+          "2134286042153062794"
+        ],
+        "editableUntilMsecs": "1797692020000",
+        "editsRemaining": "5",
+        "isEditEligible": true
+      },
+      "grokAnalysisButton": true,
+      "grokTranslatedPostWithAvailability": {
+        "isAvailable": false
+      },
+      "hasBirdwatchNotes": false,
+      "isTranslatable": true,
+      "legacy": {
+        "bookmarkCount": 0,
+        "bookmarked": false,
+        "conversationIdStr": "2134286042153062794",
+        "createdAt": "Sat Dec 19 13:53:40 +0000 2026",
+        "displayTextRange": [
+          0,
+          38
+        ],
+        "entities": {},
+        "favoriteCount": 0,
+        "favorited": false,
+        "fullText": "浪人界隈の女さん見てたら本当に体調悪くなった\n比喩とかではなく本当に吐きそう",
+        "idStr": "2134286042153062794",
+        "isQuoteStatus": false,
+        "lang": "ja",
+        "quoteCount": 1,
+        "replyCount": 0,
+        "retweetCount": 0,
+        "retweeted": false,
+        "userIdStr": "1966785609529483264"
+      },
+      "restId": "2134286042153062794",
+      "unmentionData": {},
+      "views": {
+        "count": "254",
+        "state": "EnabledWithCount"
+      }
+    },
+    "user": {
+      "typename": "User",
+      "actionCounts": {
+        "favoritesCount": 694
+      },
+      "affiliatesHighlightedLabel": {},
+      "avatar": {
+        "imageUrl": "https://pbs.twimg.com/profile_images/2118670929802997760/sDGE1rW1_normal.jpg"
+      },
+      "banner": {
+        "imageUrl": "https://pbs.twimg.com/profile_banners/1966785609529483264/1782304021"
+      },
+      "core": {
+        "createdAt": "Sat Sep 13 08:46:52 +0000 2025",
+        "name": "教養人",
+        "screenName": "299792457_"
+      },
+      "followRequestSent": false,
+      "hasGraduatedAccess": true,
+      "id": "VXNlcjoxOTY2Nzg1NjA5NTI5NDgzMjY0",
+      "isBlueVerified": false,
+      "location": {
+        "location": ""
+      },
+      "mediaPermissions": {
+        "canMediaTag": false
+      },
+      "notificationsSettings": {
+        "notificationsEnabled": false
+      },
+      "parodyCommentaryFanLabel": "None",
+      "pinnedItems": {
+        "tweetIdsStr": [
+          "2083383324878471254"
+        ]
+      },
+      "possiblySensitive": false,
+      "privacy": {
+        "_protected": false
+      },
+      "profileBio": {
+        "description": "フレネミー",
+        "entities": {
+          "description": {}
+        }
+      },
+      "profileDescriptionLanguage": "ja",
+      "profileImageShape": "Circle",
+      "profileMetadata": {
+        "profileInterstitialType": ""
+      },
+      "profileTranslation": {
+        "translatorType": "none"
+      },
+      "relationshipCounts": {
+        "followers": 46,
+        "following": 51
+      },
+      "relationshipPerspectives": {
+        "blockedBy": false,
+        "blocking": false,
+        "followedBy": false,
+        "following": false,
+        "liveFollowing": false,
+        "muting": false
+      },
+      "restId": "1966785609529483264",
+      "superFollowEligible": false,
+      "superFollowedBy": false,
+      "superFollowing": false,
+      "tweetCounts": {
+        "mediaTweets": 34,
+        "tweets": 226
+      },
+      "verification": {
+        "verified": false
+      },
+      "website": {
+        "url": ""
+      }
+    },
+    "replies": []
+  }
+}
